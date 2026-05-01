@@ -1,0 +1,3552 @@
+<!-- Design System -->
+<!doctype html>
+
+<html class="dark" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>BankAlone | The Sovereign Ledger</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-container": "#708ab5",
+              "surface-container-high": "#252b31",
+              secondary: "#44ddc1",
+              "on-tertiary-container": "#9270ff",
+              "inverse-primary": "#465f88",
+              "surface-container": "#1a2027",
+              "surface-container-lowest": "#090f15",
+              "on-tertiary": "#370096",
+              "error-container": "#93000a",
+              "surface-dim": "#0e141a",
+              "secondary-fixed": "#68fadd",
+              "tertiary-container": "#26006e",
+              "surface-container-low": "#161c22",
+              "on-error": "#690005",
+              "primary-container": "#002147",
+              "tertiary-fixed": "#e8deff",
+              "secondary-container": "#00bea4",
+              "tertiary-fixed-dim": "#cdbdff",
+              tertiary: "#cdbdff",
+              error: "#ffb4ab",
+              "on-secondary": "#00382f",
+              outline: "#8e9099",
+              "on-primary": "#143057",
+              "surface-tint": "#aec7f6",
+              "primary-fixed-dim": "#aec7f6",
+              "secondary-fixed-dim": "#44ddc1",
+              "on-secondary-fixed": "#00201a",
+              "on-tertiary-fixed-variant": "#4f00d0",
+              "inverse-surface": "#dde3ec",
+              "on-background": "#dde3ec",
+              "surface-container-highest": "#2f353c",
+              "on-secondary-fixed-variant": "#005145",
+              background: "#0e141a",
+              surface: "#0e141a",
+              primary: "#aec7f6",
+              "on-error-container": "#ffdad6",
+              "surface-variant": "#2f353c",
+              "primary-fixed": "#d6e3ff",
+              "outline-variant": "#44474e",
+              "inverse-on-surface": "#2b3138",
+              "surface-bright": "#343a41",
+              "on-secondary-container": "#00463b",
+              "on-tertiary-fixed": "#20005f",
+              "on-surface": "#dde3ec",
+              "on-primary-fixed": "#001b3d",
+              "on-surface-variant": "#c4c6cf",
+              "on-primary-fixed-variant": "#2d476f",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            fontFamily: {
+              headline: ["Manrope"],
+              body: ["Inter"],
+              label: ["Inter"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .glass-panel {
+        background: rgba(14, 20, 26, 0.7);
+        backdrop-filter: blur(24px);
+      }
+      .signature-gradient {
+        background: linear-gradient(135deg, #aec7f6 0%, #44ddc1 100%);
+      }
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      body {
+        background-color: #0e141a;
+        color: #dde3ec;
+        font-family: "Inter", sans-serif;
+      }
+      .editorial-text {
+        font-family: "Manrope", sans-serif;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="min-h-screen pb-24">
+    <!-- TopAppBar -->
+    <header
+      class="fixed top-0 left-0 w-full z-50 bg-[#0e141a]/70 backdrop-blur-[24px] bg-[#161c22] shadow-[0px_20px_40px_rgba(0,0,0,0.06)] flex justify-between items-center px-6 py-4"
+    >
+      <div class="flex items-center gap-3">
+        <div
+          class="w-10 h-10 rounded-xl overflow-hidden bg-surface-container-highest flex items-center justify-center"
+        >
+          <img
+            alt="User profile"
+            class="w-full h-full object-cover"
+            data-alt="Close up studio portrait of a professional Pakistani man with a confident smile, warm studio lighting, modern corporate aesthetic"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDvyOzTnGWsr3dCkhldB3t8BZFkdEzgvfp9vl4yRIpxYV-1rGKEB6d6DWKuRUW0DmcIObKItfEwdfAcjHpX-y7lfdmSi99yG-qZRZQh6oT8X1Zp-2gRQZgKdpo0pNF5OugbrottiG86M0ZgMluKs1MDFW0HUuHcy1WmPELrFCB5XmwZmULtlCDxL_qe5nhfsTbGWxoRIkJDZUB3yeRnP9MHVrwsoob11Lg54GBcNanWJHnlFS-kDl1hlNzd3gwjxo8aGUD7DsFQxs"
+          />
+        </div>
+        <span
+          class="text-white font-manrope font-black tracking-tighter text-lg"
+          >BankAlone</span
+        >
+      </div>
+      <div class="flex items-center gap-4">
+        <button
+          class="material-symbols-outlined text-[#aec7f6] hover:bg-white/5 transition-colors p-2 rounded-lg active:scale-95 transition-transform duration-200"
+        >
+          notifications
+        </button>
+      </div>
+    </header>
+    <main class="pt-24 px-6 max-w-2xl mx-auto space-y-8">
+      <!-- Hero Balance Section -->
+      <section class="space-y-2">
+        <div class="flex justify-between items-end">
+          <div>
+            <p
+              class="text-on-surface-variant font-label text-xs uppercase tracking-widest font-semibold"
+            >
+              Total Balance
+            </p>
+            <div class="flex items-baseline gap-2 mt-1">
+              <span
+                class="editorial-text text-sm font-semibold text-on-surface/60 align-top"
+                >PKR</span
+              >
+              <h1 class="editorial-text text-4xl font-extrabold tracking-tight">
+                1,250,000<span class="opacity-50">.00</span>
+              </h1>
+            </div>
+          </div>
+          <button
+            class="w-10 h-10 flex items-center justify-center bg-surface-container-high rounded-lg text-primary"
+          >
+            <span
+              class="material-symbols-outlined"
+              style="font-variation-settings: &quot;FILL&quot; 1"
+              >visibility</span
+            >
+          </button>
+        </div>
+        <!-- Sovereign Card (Bento-style) -->
+        <div
+          class="relative overflow-hidden w-full aspect-[1.586/1] rounded-xl signature-gradient p-8 flex flex-col justify-between shadow-[0px_20px_40px_rgba(0,0,0,0.2)]"
+        >
+          <div class="flex justify-between items-start">
+            <div class="space-y-1">
+              <p
+                class="editorial-text text-on-primary text-xs font-bold uppercase tracking-widest opacity-80"
+              >
+                Sovereign Elite
+              </p>
+              <p class="editorial-text text-on-primary text-lg font-bold">
+                Arsalan Ahmed
+              </p>
+            </div>
+            <div
+              class="material-symbols-outlined text-on-primary text-3xl opacity-90"
+            >
+              contactless
+            </div>
+          </div>
+          <div class="space-y-4">
+            <p
+              class="editorial-text text-on-primary text-xl font-bold tracking-[0.2em]"
+            >
+              •••• •••• •••• 8824
+            </p>
+            <div class="flex justify-between items-center">
+              <div class="flex gap-4">
+                <div>
+                  <p
+                    class="text-[10px] text-on-primary uppercase font-bold opacity-60"
+                  >
+                    Expiry
+                  </p>
+                  <p class="text-sm text-on-primary font-bold">12/28</p>
+                </div>
+                <div>
+                  <p
+                    class="text-[10px] text-on-primary uppercase font-bold opacity-60"
+                  >
+                    CVV
+                  </p>
+                  <p class="text-sm text-on-primary font-bold">***</p>
+                </div>
+              </div>
+              <div
+                class="w-12 h-8 bg-white/20 backdrop-blur-md rounded-md flex items-center justify-center"
+              >
+                <div class="flex -space-x-3">
+                  <div class="w-6 h-6 rounded-full bg-error/80"></div>
+                  <div class="w-6 h-6 rounded-full bg-tertiary/80"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Decorative element -->
+          <div
+            class="absolute -bottom-10 -right-10 w-40 h-40 bg-white/10 rounded-full blur-3xl"
+          ></div>
+        </div>
+      </section>
+      <!-- Quick Actions Grid -->
+      <section class="grid grid-cols-4 gap-4">
+        <div class="flex flex-col items-center gap-2 group cursor-pointer">
+          <div
+            class="w-full aspect-square bg-surface-container-low rounded-xl flex items-center justify-center group-active:scale-95 transition-all duration-200 shadow-none border-none"
+          >
+            <span class="material-symbols-outlined text-secondary text-2xl"
+              >send</span
+            >
+          </div>
+          <span
+            class="text-[10px] font-bold uppercase tracking-wider text-on-surface-variant"
+            >Send</span
+          >
+        </div>
+        <div class="flex flex-col items-center gap-2 group cursor-pointer">
+          <div
+            class="w-full aspect-square bg-surface-container-low rounded-xl flex items-center justify-center group-active:scale-95 transition-all duration-200"
+          >
+            <span class="material-symbols-outlined text-secondary text-2xl"
+              >call_received</span
+            >
+          </div>
+          <span
+            class="text-[10px] font-bold uppercase tracking-wider text-on-surface-variant"
+            >Receive</span
+          >
+        </div>
+        <div class="flex flex-col items-center gap-2 group cursor-pointer">
+          <div
+            class="w-full aspect-square bg-surface-container-low rounded-xl flex items-center justify-center group-active:scale-95 transition-all duration-200"
+          >
+            <span class="material-symbols-outlined text-secondary text-2xl"
+              >receipt_long</span
+            >
+          </div>
+          <span
+            class="text-[10px] font-bold uppercase tracking-wider text-on-surface-variant"
+            >Bills</span
+          >
+        </div>
+        <div class="flex flex-col items-center gap-2 group cursor-pointer">
+          <div
+            class="w-full aspect-square bg-surface-container-low rounded-xl flex items-center justify-center group-active:scale-95 transition-all duration-200"
+          >
+            <span class="material-symbols-outlined text-secondary text-2xl"
+              >add_card</span
+            >
+          </div>
+          <span
+            class="text-[10px] font-bold uppercase tracking-wider text-on-surface-variant"
+            >Top-up</span
+          >
+        </div>
+      </section>
+      <!-- Insights Bento -->
+      <section class="grid grid-cols-2 gap-4">
+        <div class="bg-surface-container-low p-5 rounded-xl space-y-3">
+          <p
+            class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant"
+          >
+            Monthly Spending
+          </p>
+          <div class="flex items-baseline gap-1">
+            <span class="text-xs text-on-surface/40">PKR</span>
+            <p class="editorial-text text-xl font-bold">42,850</p>
+          </div>
+          <div
+            class="h-1.5 w-full bg-surface-container-highest rounded-full overflow-hidden"
+          >
+            <div class="h-full bg-error w-[65%] rounded-full"></div>
+          </div>
+        </div>
+        <div class="bg-surface-container-low p-5 rounded-xl space-y-3">
+          <p
+            class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant"
+          >
+            Savings Goal
+          </p>
+          <div class="flex items-baseline gap-1">
+            <span class="text-xs text-on-surface/40">PKR</span>
+            <p class="editorial-text text-xl font-bold">128,000</p>
+          </div>
+          <div
+            class="h-1.5 w-full bg-surface-container-highest rounded-full overflow-hidden"
+          >
+            <div class="h-full bg-secondary w-[40%] rounded-full"></div>
+          </div>
+        </div>
+      </section>
+      <!-- Recent Transactions -->
+      <section class="space-y-6">
+        <div class="flex justify-between items-center">
+          <h2 class="editorial-text text-lg font-bold tracking-tight">
+            Recent Activity
+          </h2>
+          <button
+            class="text-secondary text-xs font-bold uppercase tracking-widest"
+          >
+            View All
+          </button>
+        </div>
+        <div class="space-y-6">
+          <!-- Transaction Item -->
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-4">
+              <div
+                class="w-12 h-12 bg-surface-container-highest rounded-xl flex items-center justify-center"
+              >
+                <span class="material-symbols-outlined text-tertiary"
+                  >shopping_bag</span
+                >
+              </div>
+              <div>
+                <p class="font-bold text-sm">Carrefour Market</p>
+                <p
+                  class="text-[10px] text-on-surface-variant uppercase font-semibold"
+                >
+                  Groceries • 2:45 PM
+                </p>
+              </div>
+            </div>
+            <div class="text-right">
+              <p class="editorial-text font-bold text-sm text-error">
+                - PKR 4,200.00
+              </p>
+              <span
+                class="px-2 py-0.5 rounded-full bg-secondary-container/20 text-[8px] text-secondary-container font-bold uppercase tracking-tighter"
+                >SBP Regulated</span
+              >
+            </div>
+          </div>
+          <!-- Transaction Item -->
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-4">
+              <div
+                class="w-12 h-12 bg-surface-container-highest rounded-xl flex items-center justify-center"
+              >
+                <span class="material-symbols-outlined text-secondary"
+                  >payments</span
+                >
+              </div>
+              <div>
+                <p class="font-bold text-sm">Salary Deposit</p>
+                <p
+                  class="text-[10px] text-on-surface-variant uppercase font-semibold"
+                >
+                  Income • Yesterday
+                </p>
+              </div>
+            </div>
+            <div class="text-right">
+              <p class="editorial-text font-bold text-sm text-secondary">
+                + PKR 185,000.00
+              </p>
+            </div>
+          </div>
+          <!-- Transaction Item -->
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-4">
+              <div
+                class="w-12 h-12 bg-surface-container-highest rounded-xl flex items-center justify-center"
+              >
+                <span class="material-symbols-outlined text-primary">bolt</span>
+              </div>
+              <div>
+                <p class="font-bold text-sm">K-Electric Bill</p>
+                <p
+                  class="text-[10px] text-on-surface-variant uppercase font-semibold"
+                >
+                  Utilities • Oct 24
+                </p>
+              </div>
+            </div>
+            <div class="text-right">
+              <p class="editorial-text font-bold text-sm text-error">
+                - PKR 12,450.00
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- BottomNavBar -->
+    <nav
+      class="fixed bottom-0 left-0 w-full z-50 bg-[#0e141a]/70 backdrop-blur-[24px] border-t border-white/5 flex justify-around items-center h-20 pb-safe px-4 shadow-[0px_-10px_40px_rgba(0,0,0,0.2)]"
+    >
+      <button
+        class="flex flex-col items-center justify-center text-[#44ddc1] scale-110 active:translate-y-[-2px] transition-all duration-300"
+      >
+        <span
+          class="material-symbols-outlined"
+          style="font-variation-settings: &quot;FILL&quot; 1"
+          >home</span
+        >
+        <span
+          class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1"
+          >Home</span
+        >
+      </button>
+      <button
+        class="flex flex-col items-center justify-center text-slate-500 hover:text-[#aec7f6] active:translate-y-[-2px] transition-all duration-300"
+      >
+        <span class="material-symbols-outlined">payments</span>
+        <span
+          class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1"
+          >Pay</span
+        >
+      </button>
+      <button
+        class="flex flex-col items-center justify-center text-slate-500 hover:text-[#aec7f6] active:translate-y-[-2px] transition-all duration-300"
+      >
+        <span class="material-symbols-outlined">credit_card</span>
+        <span
+          class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1"
+          >Cards</span
+        >
+      </button>
+      <button
+        class="flex flex-col items-center justify-center text-slate-500 hover:text-[#aec7f6] active:translate-y-[-2px] transition-all duration-300"
+      >
+        <span class="material-symbols-outlined">settings</span>
+        <span
+          class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1"
+          >Settings</span
+        >
+      </button>
+    </nav>
+    <!-- Contextual FAB (Only on Home) -->
+    <button
+      class="fixed right-6 bottom-24 w-14 h-14 rounded-xl signature-gradient flex items-center justify-center shadow-[0px_20px_40px_rgba(68,221,193,0.3)] active:scale-90 transition-transform z-40"
+    >
+      <span class="material-symbols-outlined text-on-primary text-3xl"
+        >qr_code_scanner</span
+      >
+    </button>
+  </body>
+</html>
+
+<!-- Home Dashboard -->
+<!doctype html>
+
+<html class="dark" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>BankAlone - Transactions</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-container": "#708ab5",
+              "surface-container-high": "#252b31",
+              secondary: "#44ddc1",
+              "on-tertiary-container": "#9270ff",
+              "inverse-primary": "#465f88",
+              "surface-container": "#1a2027",
+              "surface-container-lowest": "#090f15",
+              "on-tertiary": "#370096",
+              "error-container": "#93000a",
+              "surface-dim": "#0e141a",
+              "secondary-fixed": "#68fadd",
+              "tertiary-container": "#26006e",
+              "surface-container-low": "#161c22",
+              "on-error": "#690005",
+              "primary-container": "#002147",
+              "tertiary-fixed": "#e8deff",
+              "secondary-container": "#00bea4",
+              "tertiary-fixed-dim": "#cdbdff",
+              tertiary: "#cdbdff",
+              error: "#ffb4ab",
+              "on-secondary": "#00382f",
+              outline: "#8e9099",
+              "on-primary": "#143057",
+              "surface-tint": "#aec7f6",
+              "primary-fixed-dim": "#aec7f6",
+              "secondary-fixed-dim": "#44ddc1",
+              "on-secondary-fixed": "#00201a",
+              "on-tertiary-fixed-variant": "#4f00d0",
+              "inverse-surface": "#dde3ec",
+              "on-background": "#dde3ec",
+              "surface-container-highest": "#2f353c",
+              "on-secondary-fixed-variant": "#005145",
+              background: "#0e141a",
+              surface: "#0e141a",
+              primary: "#aec7f6",
+              "on-error-container": "#ffdad6",
+              "surface-variant": "#2f353c",
+              "primary-fixed": "#d6e3ff",
+              "outline-variant": "#44474e",
+              "inverse-on-surface": "#2b3138",
+              "surface-bright": "#343a41",
+              "on-secondary-container": "#00463b",
+              "on-tertiary-fixed": "#20005f",
+              "on-surface": "#dde3ec",
+              "on-primary-fixed": "#001b3d",
+              "on-surface-variant": "#c4c6cf",
+              "on-primary-fixed-variant": "#2d476f",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            fontFamily: {
+              headline: ["Manrope"],
+              body: ["Inter"],
+              label: ["Inter"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      body {
+        background-color: #0e141a;
+        color: #dde3ec;
+        font-family: "Inter", sans-serif;
+      }
+      .editorial-header {
+        font-family: "Manrope", sans-serif;
+      }
+      .glass-nav {
+        backdrop-filter: blur(24px);
+        background: rgba(14, 20, 26, 0.7);
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-surface selection:bg-secondary/30">
+    <!-- TopAppBar -->
+    <header
+      class="fixed top-0 left-0 w-full z-50 bg-[#0e141a]/70 backdrop-blur-[24px] shadow-[0px_20px_40px_rgba(0,0,0,0.06)] flex justify-between items-center px-6 py-4"
+    >
+      <div class="flex items-center gap-3">
+        <div
+          class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-highest border border-white/5"
+        >
+          <img
+            alt="User Profile"
+            class="w-full h-full object-cover"
+            data-alt="Close-up studio portrait of a professional man with neutral expression, soft cinematic lighting, dark background, premium feel"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8W2nAOfjInkmsy2uNvA3jXG5NgxUrqOAiDr_E-0OLFY7D0XyeZus4uqhWQJMjGaB88hzvs9JjsFpAsKfr3bzq2OO5vrTdtMiOIZjLi_eosT3uW-u_IZJ24Joq2G-aRrFLqaYyzf2amIs0lJfvZwrKm0MmWVh9izwY-P87D37juj-cNfb0ROy7W9qJLBni56gWaxf_9yuAVwLVybR8rt5zyJZkFBDAAML19cGWHc7HpmaYLvPC_ZFIIGYUMCi35RKfgUCNUtydTfY"
+          />
+        </div>
+        <h1 class="text-white font-manrope font-black tracking-tighter text-lg">
+          BankAlone
+        </h1>
+      </div>
+      <div class="flex items-center gap-4">
+        <button
+          class="text-[#aec7f6] hover:bg-white/5 transition-colors p-2 rounded-lg active:scale-95 transition-transform duration-200"
+        >
+          <span class="material-symbols-outlined">notifications</span>
+        </button>
+      </div>
+    </header>
+    <main class="pt-24 pb-32 px-6 max-w-2xl mx-auto min-h-screen">
+      <!-- Editorial Hero Section -->
+      <section class="mb-10">
+        <span
+          class="text-secondary font-manrope font-bold text-xs uppercase tracking-[0.2em] mb-2 block"
+          >Ledger Insight</span
+        >
+        <h2
+          class="text-4xl font-manrope font-extrabold text-on-surface tracking-tight leading-tight"
+        >
+          Transaction History
+        </h2>
+        <p class="text-on-surface-variant mt-2 max-w-xs font-body">
+          Real-time oversight of your sovereign financial flows.
+        </p>
+      </section>
+      <!-- Filters -->
+      <section class="mb-8 flex gap-3 overflow-x-auto pb-4 scrollbar-hide">
+        <button
+          class="px-6 py-3 rounded-xl bg-gradient-to-br from-primary to-secondary text-on-primary font-bold text-sm shadow-lg whitespace-nowrap active:scale-95 transition-all"
+        >
+          All History
+        </button>
+        <button
+          class="px-6 py-3 rounded-xl bg-surface-container-highest text-on-surface font-semibold text-sm border border-primary/15 whitespace-nowrap hover:bg-white/5 transition-colors active:scale-95"
+        >
+          Income
+        </button>
+        <button
+          class="px-6 py-3 rounded-xl bg-surface-container-highest text-on-surface font-semibold text-sm border border-primary/15 whitespace-nowrap hover:bg-white/5 transition-colors active:scale-95"
+        >
+          Expense
+        </button>
+        <button
+          class="px-6 py-3 rounded-xl bg-surface-container-highest text-on-surface font-semibold text-sm border border-primary/15 whitespace-nowrap hover:bg-white/5 transition-colors active:scale-95"
+        >
+          Bills
+        </button>
+      </section>
+      <!-- Transaction List -->
+      <div class="space-y-10">
+        <!-- Group: Today -->
+        <div class="space-y-4">
+          <div class="flex items-center justify-between">
+            <h3
+              class="text-on-surface-variant font-manrope font-bold text-xs uppercase tracking-widest"
+            >
+              Today, Oct 24
+            </h3>
+            <div class="h-px flex-1 bg-surface-container-highest ml-4"></div>
+          </div>
+          <div class="space-y-2">
+            <!-- Transaction Item -->
+            <div
+              class="group flex items-center justify-between p-4 rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-all cursor-pointer"
+            >
+              <div class="flex items-center gap-4">
+                <div
+                  class="w-12 h-12 rounded-xl bg-surface-container-highest flex items-center justify-center text-secondary"
+                >
+                  <span class="material-symbols-outlined text-[28px]"
+                    >shopping_bag</span
+                  >
+                </div>
+                <div>
+                  <h4
+                    class="font-bold text-on-surface font-headline tracking-tight"
+                  >
+                    Khaadi Retail
+                  </h4>
+                  <p class="text-xs text-on-surface-variant font-body">
+                    Apparel &amp; Lifestyle
+                  </p>
+                </div>
+              </div>
+              <div class="text-right">
+                <div class="flex items-baseline justify-end gap-1">
+                  <span
+                    class="text-[10px] font-bold text-on-surface-variant font-body align-top"
+                    >PKR</span
+                  >
+                  <span class="text-lg font-bold text-on-surface font-headline"
+                    >12,450.00</span
+                  >
+                </div>
+                <p
+                  class="text-[10px] text-error font-bold uppercase tracking-tighter"
+                >
+                  Debit
+                </p>
+              </div>
+            </div>
+            <!-- Transaction Item -->
+            <div
+              class="group flex items-center justify-between p-4 rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-all cursor-pointer"
+            >
+              <div class="flex items-center gap-4">
+                <div
+                  class="w-12 h-12 rounded-xl bg-surface-container-highest flex items-center justify-center text-primary"
+                >
+                  <span class="material-symbols-outlined text-[28px]"
+                    >payments</span
+                  >
+                </div>
+                <div>
+                  <h4
+                    class="font-bold text-on-surface font-headline tracking-tight"
+                  >
+                    Salary Credit
+                  </h4>
+                  <p class="text-xs text-on-surface-variant font-body">
+                    Systems Ltd
+                  </p>
+                </div>
+              </div>
+              <div class="text-right">
+                <div class="flex items-baseline justify-end gap-1">
+                  <span
+                    class="text-[10px] font-bold text-on-surface-variant font-body align-top"
+                    >PKR</span
+                  >
+                  <span class="text-lg font-bold text-on-surface font-headline"
+                    >245,000.00</span
+                  >
+                </div>
+                <p
+                  class="text-[10px] text-secondary font-bold uppercase tracking-tighter"
+                >
+                  Credit
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Group: Yesterday -->
+        <div class="space-y-4">
+          <div class="flex items-center justify-between">
+            <h3
+              class="text-on-surface-variant font-manrope font-bold text-xs uppercase tracking-widest"
+            >
+              Yesterday, Oct 23
+            </h3>
+            <div class="h-px flex-1 bg-surface-container-highest ml-4"></div>
+          </div>
+          <div class="space-y-2">
+            <!-- Transaction Item -->
+            <div
+              class="group flex items-center justify-between p-4 rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-all cursor-pointer"
+            >
+              <div class="flex items-center gap-4">
+                <div
+                  class="w-12 h-12 rounded-xl bg-surface-container-highest flex items-center justify-center text-tertiary"
+                >
+                  <span class="material-symbols-outlined text-[28px]"
+                    >bolt</span
+                  >
+                </div>
+                <div>
+                  <h4
+                    class="font-bold text-on-surface font-headline tracking-tight"
+                  >
+                    K-Electric Bill
+                  </h4>
+                  <p class="text-xs text-on-surface-variant font-body">
+                    Utility Payment
+                  </p>
+                </div>
+              </div>
+              <div class="text-right">
+                <div class="flex items-baseline justify-end gap-1">
+                  <span
+                    class="text-[10px] font-bold text-on-surface-variant font-body align-top"
+                    >PKR</span
+                  >
+                  <span class="text-lg font-bold text-on-surface font-headline"
+                    >18,290.00</span
+                  >
+                </div>
+                <p
+                  class="text-[10px] text-error font-bold uppercase tracking-tighter"
+                >
+                  Debit
+                </p>
+              </div>
+            </div>
+            <!-- Transaction Item -->
+            <div
+              class="group flex items-center justify-between p-4 rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-all cursor-pointer"
+            >
+              <div class="flex items-center gap-4">
+                <div
+                  class="w-12 h-12 rounded-xl bg-surface-container-highest flex items-center justify-center text-[#aec7f6]"
+                >
+                  <span class="material-symbols-outlined text-[28px]"
+                    >restaurant</span
+                  >
+                </div>
+                <div>
+                  <h4
+                    class="font-bold text-on-surface font-headline tracking-tight"
+                  >
+                    Kolachi Rest.
+                  </h4>
+                  <p class="text-xs text-on-surface-variant font-body">
+                    Dining &amp; Food
+                  </p>
+                </div>
+              </div>
+              <div class="text-right">
+                <div class="flex items-baseline justify-end gap-1">
+                  <span
+                    class="text-[10px] font-bold text-on-surface-variant font-body align-top"
+                    >PKR</span
+                  >
+                  <span class="text-lg font-bold text-on-surface font-headline"
+                    >6,500.00</span
+                  >
+                </div>
+                <p
+                  class="text-[10px] text-error font-bold uppercase tracking-tighter"
+                >
+                  Debit
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Group: Last Week -->
+        <div class="space-y-4">
+          <div class="flex items-center justify-between">
+            <h3
+              class="text-on-surface-variant font-manrope font-bold text-xs uppercase tracking-widest"
+            >
+              Oct 20, 2023
+            </h3>
+            <div class="h-px flex-1 bg-surface-container-highest ml-4"></div>
+          </div>
+          <div class="space-y-2">
+            <!-- Transaction Item -->
+            <div
+              class="group flex items-center justify-between p-4 rounded-xl bg-surface-container-low hover:bg-surface-container-high transition-all cursor-pointer"
+            >
+              <div class="flex items-center gap-4">
+                <div
+                  class="w-12 h-12 rounded-xl bg-surface-container-highest flex items-center justify-center text-secondary"
+                >
+                  <span class="material-symbols-outlined text-[28px]"
+                    >local_gas_station</span
+                  >
+                </div>
+                <div>
+                  <h4
+                    class="font-bold text-on-surface font-headline tracking-tight"
+                  >
+                    Shell Pakistan
+                  </h4>
+                  <p class="text-xs text-on-surface-variant font-body">
+                    Fuel &amp; Travel
+                  </p>
+                </div>
+              </div>
+              <div class="text-right">
+                <div class="flex items-baseline justify-end gap-1">
+                  <span
+                    class="text-[10px] font-bold text-on-surface-variant font-body align-top"
+                    >PKR</span
+                  >
+                  <span class="text-lg font-bold text-on-surface font-headline"
+                    >9,000.00</span
+                  >
+                </div>
+                <p
+                  class="text-[10px] text-error font-bold uppercase tracking-tighter"
+                >
+                  Debit
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Featured Banner -->
+      <div
+        class="mt-12 p-6 rounded-2xl bg-surface-container-highest relative overflow-hidden"
+      >
+        <div class="relative z-10">
+          <h4 class="text-white font-manrope font-bold text-xl tracking-tight">
+            Analyze Monthly Spending
+          </h4>
+          <p class="text-on-surface-variant text-sm mt-1 mb-4">
+            Get a detailed breakdown of your expenses for October.
+          </p>
+          <button
+            class="text-secondary font-bold text-sm flex items-center gap-2 group"
+          >
+            View Insights
+            <span
+              class="material-symbols-outlined group-hover:translate-x-1 transition-transform"
+              >arrow_forward</span
+            >
+          </button>
+        </div>
+        <!-- Decorative Ghost Gradient -->
+        <div
+          class="absolute top-0 right-0 w-32 h-32 bg-secondary/10 blur-[60px] rounded-full -mr-10 -mt-10"
+        ></div>
+      </div>
+    </main>
+    <!-- BottomNavBar -->
+    <nav
+      class="fixed bottom-0 left-0 w-full z-50 border-t border-white/5 bg-[#0e141a]/70 backdrop-blur-[24px] shadow-[0px_-10px_40px_rgba(0,0,0,0.2)] flex justify-around items-center h-20 pb-safe px-4"
+    >
+      <a
+        class="flex flex-col items-center justify-center text-slate-500 hover:text-[#aec7f6] transition-all active:translate-y-[-2px] duration-300"
+        href="#"
+      >
+        <span class="material-symbols-outlined">home</span>
+        <span
+          class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1"
+          >Home</span
+        >
+      </a>
+      <a
+        class="flex flex-col items-center justify-center text-[#44ddc1] scale-110 active:translate-y-[-2px] transition-all duration-300"
+        href="#"
+      >
+        <span
+          class="material-symbols-outlined"
+          style="font-variation-settings: &quot;FILL&quot; 1"
+          >payments</span
+        >
+        <span
+          class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1"
+          >Pay</span
+        >
+      </a>
+      <a
+        class="flex flex-col items-center justify-center text-slate-500 hover:text-[#aec7f6] transition-all active:translate-y-[-2px] duration-300"
+        href="#"
+      >
+        <span class="material-symbols-outlined">credit_card</span>
+        <span
+          class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1"
+          >Cards</span
+        >
+      </a>
+      <a
+        class="flex flex-col items-center justify-center text-slate-500 hover:text-[#aec7f6] transition-all active:translate-y-[-2px] duration-300"
+        href="#"
+      >
+        <span class="material-symbols-outlined">settings</span>
+        <span
+          class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1"
+          >Settings</span
+        >
+      </a>
+    </nav>
+  </body>
+</html>
+
+<!-- Transaction History -->
+<!doctype html>
+
+<html class="dark" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-container": "#708ab5",
+              "surface-container-high": "#252b31",
+              secondary: "#44ddc1",
+              "on-tertiary-container": "#9270ff",
+              "inverse-primary": "#465f88",
+              "surface-container": "#1a2027",
+              "surface-container-lowest": "#090f15",
+              "on-tertiary": "#370096",
+              "error-container": "#93000a",
+              "surface-dim": "#0e141a",
+              "secondary-fixed": "#68fadd",
+              "tertiary-container": "#26006e",
+              "surface-container-low": "#161c22",
+              "on-error": "#690005",
+              "primary-container": "#002147",
+              "tertiary-fixed": "#e8deff",
+              "secondary-container": "#00bea4",
+              "tertiary-fixed-dim": "#cdbdff",
+              tertiary: "#cdbdff",
+              error: "#ffb4ab",
+              "on-secondary": "#00382f",
+              outline: "#8e9099",
+              "on-primary": "#143057",
+              "surface-tint": "#aec7f6",
+              "primary-fixed-dim": "#aec7f6",
+              "secondary-fixed-dim": "#44ddc1",
+              "on-secondary-fixed": "#00201a",
+              "on-tertiary-fixed-variant": "#4f00d0",
+              "inverse-surface": "#dde3ec",
+              "on-background": "#dde3ec",
+              "surface-container-highest": "#2f353c",
+              "on-secondary-fixed-variant": "#005145",
+              background: "#0e141a",
+              surface: "#0e141a",
+              primary: "#aec7f6",
+              "on-error-container": "#ffdad6",
+              "surface-variant": "#2f353c",
+              "primary-fixed": "#d6e3ff",
+              "outline-variant": "#44474e",
+              "inverse-on-surface": "#2b3138",
+              "surface-bright": "#343a41",
+              "on-secondary-container": "#00463b",
+              "on-tertiary-fixed": "#20005f",
+              "on-surface": "#dde3ec",
+              "on-primary-fixed": "#001b3d",
+              "on-surface-variant": "#c4c6cf",
+              "on-primary-fixed-variant": "#2d476f",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            fontFamily: {
+              headline: ["Manrope"],
+              body: ["Inter"],
+              label: ["Inter"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      .glass-panel {
+        background: rgba(14, 20, 26, 0.7);
+        backdrop-filter: blur(24px);
+      }
+      .signature-gradient {
+        background: linear-gradient(135deg, #aec7f6 0%, #44ddc1 100%);
+      }
+      ::-webkit-scrollbar {
+        width: 0px;
+        background: transparent;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-surface font-body text-on-surface min-h-screen">
+    <!-- TopAppBar -->
+    <header
+      class="fixed top-0 left-0 w-full z-50 bg-[#0e141a]/70 backdrop-blur-[24px] shadow-none"
+    >
+      <div class="flex justify-between items-center px-6 py-4">
+        <div class="flex items-center gap-3">
+          <span
+            class="material-symbols-outlined text-primary cursor-pointer hover:bg-white/5 p-2 rounded-lg transition-colors"
+            >arrow_back</span
+          >
+          <h1
+            class="text-white font-headline font-black tracking-tighter text-lg"
+          >
+            BankAlone
+          </h1>
+        </div>
+        <div class="flex items-center gap-4">
+          <div
+            class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden border border-white/5"
+          >
+            <img
+              alt="User Profile"
+              class="w-full h-full object-cover"
+              data-alt="close-up portrait of a professional man in a dark studio setting with soft side lighting"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnlIge_l7R0EuJKi1eK83M7erUn1eYb_CbRnqE6EsW3TP-9IG5Mw1LapfxiAprqQ-2L-Fv49-QD0sG4sVbfCwFiPs6PUL-IVWp4H8k1toV6_j7OrJPD2n6AclgpNmih6qLMNUAb5kJYacyFca-YGZn87A34yY85R6GJxJ2zMFHQ0XTMVajO-hrjd5UckhBdhNlfOSXeqa6ZXcxdc8b6Vf621wmrgBRbeqwj7dquZSDdEWXWxNE4NO0U_IRTOValM7L8n7kVpznIgY"
+            />
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="pt-24 pb-32 px-6 max-w-2xl mx-auto">
+      <!-- Editorial Header -->
+      <div class="mb-8">
+        <p
+          class="text-secondary font-label text-xs uppercase tracking-[0.2em] mb-2 font-semibold"
+        >
+          Transfer Funds
+        </p>
+        <h2
+          class="font-headline text-3xl font-extrabold tracking-tight text-white leading-tight"
+        >
+          Send money to <br /><span class="text-primary"
+            >anyone, anywhere.</span
+          >
+        </h2>
+      </div>
+      <!-- Search & Quick Action Bento Section -->
+      <div class="grid grid-cols-1 gap-4 mb-8">
+        <!-- Search Input -->
+        <div class="relative group">
+          <div
+            class="absolute inset-y-0 left-4 flex items-center pointer-events-none"
+          >
+            <span class="material-symbols-outlined text-outline">search</span>
+          </div>
+          <input
+            class="w-full bg-surface-container-high border-none rounded-xl py-4 pl-12 pr-4 text-on-surface placeholder:text-outline focus:ring-2 focus:ring-secondary/20 focus:bg-surface-container-highest transition-all font-body"
+            placeholder="Name, phone number or IBAN"
+            type="text"
+          />
+        </div>
+      </div>
+      <!-- Tabs Navigation -->
+      <div class="flex space-x-1 p-1 bg-surface-container-low rounded-xl mb-8">
+        <button
+          class="flex-1 py-3 px-4 rounded-lg text-sm font-semibold transition-all signature-gradient text-on-primary"
+        >
+          Bank
+        </button>
+        <button
+          class="flex-1 py-3 px-4 rounded-lg text-sm font-semibold transition-all text-slate-400 hover:text-white"
+        >
+          Wallet
+        </button>
+        <button
+          class="flex-1 py-3 px-4 rounded-lg text-sm font-semibold transition-all text-slate-400 hover:text-white"
+        >
+          Phone
+        </button>
+      </div>
+      <!-- Frequent Contacts (Asymmetric Scroll) -->
+      <div class="mb-10">
+        <div class="flex justify-between items-end mb-6">
+          <h3 class="font-headline text-lg font-bold text-white tracking-tight">
+            Recent Recipients
+          </h3>
+          <button
+            class="text-secondary font-label text-xs font-bold uppercase tracking-wider hover:opacity-80 transition-opacity"
+          >
+            View All
+          </button>
+        </div>
+        <div class="flex gap-4 overflow-x-auto pb-4 -mx-2 px-2 snap-x">
+          <!-- Contact 1 -->
+          <div class="flex-shrink-0 snap-start text-center group">
+            <div
+              class="w-16 h-16 rounded-full bg-surface-container-highest flex items-center justify-center p-1 mb-3 group-active:scale-90 transition-transform"
+            >
+              <div
+                class="w-full h-full rounded-full overflow-hidden border-2 border-secondary/30"
+              >
+                <img
+                  alt="Contact"
+                  class="w-full h-full object-cover"
+                  data-alt="portrait of a smiling young man with dark hair against a soft urban background"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeJ4jyGLQyqcZyTpq8b15idgI1KO9kos76TjSBDPaBxGjgQN3SCcBan0ZRmpMaHcgtIP9xtyesZULFpUnqnvCYYv2MCS7N15Da7KQgEFy19bf8yKsVsHTe6kc2M8abbt0OEXeKSzPnO1IAstJapvzbziFXZgZRH0x4-Fx4qN8S_8fh4Tl9GGM9pDHmP-c2aau75zYMGb-50hm7m8t91pkHG6SSSkEykuI-7rm6wd88qUf_n4rsxb8xwN6IC6scWOC1Lt84DK-eCCo"
+                />
+              </div>
+            </div>
+            <p class="text-xs font-medium text-on-surface truncate w-16">
+              Zeeshan
+            </p>
+          </div>
+          <!-- Contact 2 (JazzCash Style Icon Placeholder) -->
+          <div class="flex-shrink-0 snap-start text-center group">
+            <div
+              class="w-16 h-16 rounded-full bg-surface-container-highest flex items-center justify-center p-1 mb-3 group-active:scale-90 transition-transform"
+            >
+              <div
+                class="w-full h-full rounded-full bg-[#cc0000] flex items-center justify-center"
+              >
+                <span class="text-white font-black text-[10px]">JAZZ</span>
+              </div>
+            </div>
+            <p class="text-xs font-medium text-on-surface truncate w-16">
+              JazzCash
+            </p>
+          </div>
+          <!-- Contact 3 (Easypaisa Style Icon Placeholder) -->
+          <div class="flex-shrink-0 snap-start text-center group">
+            <div
+              class="w-16 h-16 rounded-full bg-surface-container-highest flex items-center justify-center p-1 mb-3 group-active:scale-90 transition-transform"
+            >
+              <div
+                class="w-full h-full rounded-full bg-[#00a651] flex items-center justify-center"
+              >
+                <span class="text-white font-black text-[10px]">EP</span>
+              </div>
+            </div>
+            <p class="text-xs font-medium text-on-surface truncate w-16">
+              Easypaisa
+            </p>
+          </div>
+          <!-- Contact 4 -->
+          <div class="flex-shrink-0 snap-start text-center group">
+            <div
+              class="w-16 h-16 rounded-full bg-surface-container-highest flex items-center justify-center p-1 mb-3 group-active:scale-90 transition-transform"
+            >
+              <div
+                class="w-full h-full rounded-full overflow-hidden border-2 border-primary/30"
+              >
+                <img
+                  alt="Contact"
+                  class="w-full h-full object-cover"
+                  data-alt="close-up portrait of a woman with a warm smile and natural lighting"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCt_lOW5HPx3Jn_iS6K8HtgSKkBlByGodOTIQLDNHYkyaWaheEqZ2XxRA4uoPRhLeVvM23Ah7EvALhI9ihVvgQbd-qrKkjpmzLVFj1BMYFfO7PYGw5fgScZaRvuBZNoXFIyHuGtymcNSugmJfbTK47YV9fVJxToi7y3La46255fBSXHd8rsxeJTQ9Ow7i5z8S0JqxeoKkMXLMKDg2QhhiQO2u0nqjQoMzljc_QM4moyroOwg7pGlhBLudE-od2QD-m11-QFOuiLkJA"
+                />
+              </div>
+            </div>
+            <p class="text-xs font-medium text-on-surface truncate w-16">
+              Amna K.
+            </p>
+          </div>
+          <!-- Contact 5 -->
+          <div class="flex-shrink-0 snap-start text-center group">
+            <div
+              class="w-16 h-16 rounded-full bg-surface-container-highest flex items-center justify-center p-1 mb-3 group-active:scale-90 transition-transform"
+            >
+              <div
+                class="w-full h-full rounded-full overflow-hidden border-2 border-tertiary/30"
+              >
+                <img
+                  alt="Contact"
+                  class="w-full h-full object-cover"
+                  data-alt="headshot of a man with glasses looking into the camera with a friendly expression"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAx0XdC_0WCnfcHSPPSaFQ9bwpifWLaW0-MKiVs81hAa5fJsk1g2zgmhWij2kR9SJ-8J5hGm9v7_hem0CUwgI1KqXHX4X0ORGvJk-GDQIIdRJbEs0HyijEWmfDqI6ARuj5EPfCxP0gKHqWfScosmxNWDrKbU8Nt8waqzKsTAVkPaZ3fLTqKXn_bdLtvHzN1jvVJ4rIakDGMdwCdqV9ocEbrT8p8RAdf0EXL04Olr6MgfpC7sRD7vhC7rRmBynA4g8XKdy-LFCcUmUU"
+                />
+              </div>
+            </div>
+            <p class="text-xs font-medium text-on-surface truncate w-16">
+              Ali Raza
+            </p>
+          </div>
+        </div>
+      </div>
+      <!-- Bank List Section -->
+      <section class="space-y-6">
+        <h3 class="font-headline text-lg font-bold text-white tracking-tight">
+          Popular Banks
+        </h3>
+        <div class="grid grid-cols-1 gap-3">
+          <!-- Bank Item 1 -->
+          <div
+            class="flex items-center justify-between p-4 bg-surface-container-low rounded-xl group hover:bg-surface-container-high transition-colors cursor-pointer"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="w-12 h-12 bg-white/5 rounded-lg flex items-center justify-center"
+              >
+                <span
+                  class="material-symbols-outlined text-secondary"
+                  style="font-variation-settings: &quot;FILL&quot; 1"
+                  >account_balance</span
+                >
+              </div>
+              <div>
+                <p class="font-bold text-white">Habib Bank Limited</p>
+                <p
+                  class="text-xs text-outline font-label uppercase tracking-widest"
+                >
+                  HBL Pakistan
+                </p>
+              </div>
+            </div>
+            <span
+              class="material-symbols-outlined text-outline group-hover:text-secondary transition-colors"
+              >chevron_right</span
+            >
+          </div>
+          <!-- Bank Item 2 -->
+          <div
+            class="flex items-center justify-between p-4 bg-surface-container-low rounded-xl group hover:bg-surface-container-high transition-colors cursor-pointer"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="w-12 h-12 bg-white/5 rounded-lg flex items-center justify-center"
+              >
+                <span
+                  class="material-symbols-outlined text-primary"
+                  style="font-variation-settings: &quot;FILL&quot; 1"
+                  >account_balance</span
+                >
+              </div>
+              <div>
+                <p class="font-bold text-white">Meezan Bank</p>
+                <p
+                  class="text-xs text-outline font-label uppercase tracking-widest"
+                >
+                  Islamic Banking
+                </p>
+              </div>
+            </div>
+            <span
+              class="material-symbols-outlined text-outline group-hover:text-primary transition-colors"
+              >chevron_right</span
+            >
+          </div>
+          <!-- Bank Item 3 -->
+          <div
+            class="flex items-center justify-between p-4 bg-surface-container-low rounded-xl group hover:bg-surface-container-high transition-colors cursor-pointer"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="w-12 h-12 bg-white/5 rounded-lg flex items-center justify-center"
+              >
+                <span
+                  class="material-symbols-outlined text-tertiary"
+                  style="font-variation-settings: &quot;FILL&quot; 1"
+                  >account_balance</span
+                >
+              </div>
+              <div>
+                <p class="font-bold text-white">Bank Alfalah</p>
+                <p
+                  class="text-xs text-outline font-label uppercase tracking-widest"
+                >
+                  The Way Forward
+                </p>
+              </div>
+            </div>
+            <span
+              class="material-symbols-outlined text-outline group-hover:text-tertiary transition-colors"
+              >chevron_right</span
+            >
+          </div>
+        </div>
+      </section>
+      <!-- Current Balance (Contextual Signal) -->
+      <div
+        class="mt-12 p-6 rounded-2xl bg-surface-container-highest relative overflow-hidden border border-white/5"
+      >
+        <div class="relative z-10">
+          <p
+            class="text-outline font-label text-xs uppercase tracking-widest mb-1"
+          >
+            Available for Transfer
+          </p>
+          <div class="flex items-baseline gap-1">
+            <span class="text-primary font-label text-sm font-bold">PKR</span>
+            <span class="text-white font-headline text-3xl font-black"
+              >2,450,000<span class="opacity-40 text-2xl font-bold"
+                >.00</span
+              ></span
+            >
+          </div>
+        </div>
+        <!-- Decorative Abstract Gradient -->
+        <div
+          class="absolute -right-10 -bottom-10 w-40 h-40 bg-secondary/10 blur-[60px] rounded-full"
+        ></div>
+      </div>
+    </main>
+    <!-- BottomNavBar -->
+    <nav
+      class="fixed bottom-0 left-0 w-full z-50 bg-[#0e141a]/70 backdrop-blur-[24px] border-t border-white/5"
+    >
+      <div class="flex justify-around items-center h-20 pb-safe px-4">
+        <div
+          class="flex flex-col items-center justify-center text-slate-500 hover:text-[#aec7f6] transition-all cursor-pointer active:translate-y-[-2px]"
+        >
+          <span class="material-symbols-outlined">home</span>
+          <span
+            class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1"
+            >Home</span
+          >
+        </div>
+        <div
+          class="flex flex-col items-center justify-center text-[#44ddc1] scale-110 cursor-pointer active:translate-y-[-2px] transition-all"
+        >
+          <span
+            class="material-symbols-outlined"
+            style="font-variation-settings: &quot;FILL&quot; 1"
+            >payments</span
+          >
+          <span
+            class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1"
+            >Pay</span
+          >
+        </div>
+        <div
+          class="flex flex-col items-center justify-center text-slate-500 hover:text-[#aec7f6] transition-all cursor-pointer active:translate-y-[-2px]"
+        >
+          <span class="material-symbols-outlined">credit_card</span>
+          <span
+            class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1"
+            >Cards</span
+          >
+        </div>
+        <div
+          class="flex flex-col items-center justify-center text-slate-500 hover:text-[#aec7f6] transition-all cursor-pointer active:translate-y-[-2px]"
+        >
+          <span class="material-symbols-outlined">settings</span>
+          <span
+            class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1"
+            >Settings</span
+          >
+        </div>
+      </div>
+    </nav>
+    <!-- FAB for New Contact (Contextual) -->
+    <button
+      class="fixed right-6 bottom-24 w-14 h-14 signature-gradient rounded-xl shadow-[0px_20px_40px_rgba(0,0,0,0.2)] flex items-center justify-center text-on-primary active:scale-95 transition-transform z-40"
+    >
+      <span class="material-symbols-outlined text-2xl">person_add</span>
+    </button>
+  </body>
+</html>
+
+<!-- Send Money - Selection -->
+<!doctype html>
+
+<html class="dark" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Bill Payments - BankAlone</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-container": "#708ab5",
+              "surface-container-high": "#252b31",
+              secondary: "#44ddc1",
+              "on-tertiary-container": "#9270ff",
+              "inverse-primary": "#465f88",
+              "surface-container": "#1a2027",
+              "surface-container-lowest": "#090f15",
+              "on-tertiary": "#370096",
+              "error-container": "#93000a",
+              "surface-dim": "#0e141a",
+              "secondary-fixed": "#68fadd",
+              "tertiary-container": "#26006e",
+              "surface-container-low": "#161c22",
+              "on-error": "#690005",
+              "primary-container": "#002147",
+              "tertiary-fixed": "#e8deff",
+              "secondary-container": "#00bea4",
+              "tertiary-fixed-dim": "#cdbdff",
+              tertiary: "#cdbdff",
+              error: "#ffb4ab",
+              "on-secondary": "#00382f",
+              outline: "#8e9099",
+              "on-primary": "#143057",
+              "surface-tint": "#aec7f6",
+              "primary-fixed-dim": "#aec7f6",
+              "secondary-fixed-dim": "#44ddc1",
+              "on-secondary-fixed": "#00201a",
+              "on-tertiary-fixed-variant": "#4f00d0",
+              "inverse-surface": "#dde3ec",
+              "on-background": "#dde3ec",
+              "surface-container-highest": "#2f353c",
+              "on-secondary-fixed-variant": "#005145",
+              background: "#0e141a",
+              surface: "#0e141a",
+              primary: "#aec7f6",
+              "on-error-container": "#ffdad6",
+              "surface-variant": "#2f353c",
+              "primary-fixed": "#d6e3ff",
+              "outline-variant": "#44474e",
+              "inverse-on-surface": "#2b3138",
+              "surface-bright": "#343a41",
+              "on-secondary-container": "#00463b",
+              "on-tertiary-fixed": "#20005f",
+              "on-surface": "#dde3ec",
+              "on-primary-fixed": "#001b3d",
+              "on-surface-variant": "#c4c6cf",
+              "on-primary-fixed-variant": "#2d476f",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            fontFamily: {
+              headline: ["Manrope"],
+              body: ["Inter"],
+              label: ["Inter"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      .glass-effect {
+        backdrop-filter: blur(24px);
+      }
+      .gradient-btn {
+        background: linear-gradient(135deg, #aec7f6 0%, #44ddc1 100%);
+      }
+      ::-webkit-scrollbar {
+        width: 0px;
+        background: transparent;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-surface text-on-surface font-body selection:bg-secondary/30">
+    <!-- TopAppBar -->
+    <header
+      class="fixed top-0 left-0 w-full z-50 bg-[#0e141a]/70 backdrop-blur-[24px] bg-[#161c22] shadow-none"
+    >
+      <div class="flex justify-between items-center px-6 py-4">
+        <div class="flex items-center gap-3">
+          <div
+            class="w-10 h-10 rounded-xl bg-surface-container-highest flex items-center justify-center overflow-hidden"
+          >
+            <img
+              alt="User profile"
+              class="w-full h-full object-cover"
+              data-alt="Professional studio portrait of a young man with a confident expression, soft lighting on a dark background"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxHvjPouteX0hakRohPwzj4BtiPltPhTHwY7b3ZR05WocNAAFYC_4TWNeTNTggd7W_3Zk6qu5_9T4sgTX_sGwPRFrtQWY60gzYHCOY4xilpm4QgcrRRUPgLQ1xo3Pjxt3p331PnL17zDHtyZ2DEmyddPQ8UGmPB6Wks_pGHS6_QEGFRsLWoK2hZOikTt8h7O7F6nOIooAB3ecnMJA99h5UZ4rAX_ILSEoAmFNhsgtnZzlbRHMWeNHmq6Amw2AZ2WWb_sdbNFf0oOk"
+            />
+          </div>
+          <span
+            class="text-white font-manrope font-black tracking-tighter text-lg"
+            >BankAlone</span
+          >
+        </div>
+        <div class="flex items-center gap-4">
+          <button
+            class="text-slate-400 hover:bg-white/5 transition-colors p-2 rounded-lg active:scale-95 transition-transform duration-200"
+          >
+            <span class="material-symbols-outlined">notifications</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="pt-24 pb-32 px-6 max-w-4xl mx-auto">
+      <!-- Hero Section & Search -->
+      <section class="mb-10">
+        <h1
+          class="font-headline font-bold text-3xl tracking-tight text-white mb-2"
+        >
+          Bill Payments
+        </h1>
+        <p class="text-on-surface-variant font-body text-sm mb-8">
+          Settle your utilities and services instantly with a few taps.
+        </p>
+        <div class="relative group">
+          <div
+            class="absolute inset-y-0 left-4 flex items-center pointer-events-none"
+          >
+            <span class="material-symbols-outlined text-outline">search</span>
+          </div>
+          <input
+            class="w-full bg-surface-container-high border-none rounded-xl py-4 pl-12 pr-4 text-on-surface placeholder:text-outline-variant focus:ring-2 focus:ring-secondary/20 transition-all outline-none"
+            placeholder="Search for a biller (e.g. KE, PTCL)"
+            type="text"
+          />
+          <div
+            class="absolute bottom-0 left-0 w-0 h-0.5 bg-tertiary transition-all group-focus-within:w-full"
+          ></div>
+        </div>
+      </section>
+      <!-- Category Bento Grid -->
+      <section class="mb-12">
+        <div class="flex justify-between items-center mb-6">
+          <h2 class="font-headline font-bold text-lg text-primary">
+            Categories
+          </h2>
+          <button class="text-secondary font-semibold text-sm hover:underline">
+            View All
+          </button>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <!-- Electricity -->
+          <div
+            class="bg-surface-container-low p-6 rounded-xl flex flex-col items-center justify-center gap-4 hover:bg-surface-container-highest transition-colors cursor-pointer group"
+          >
+            <div
+              class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform"
+            >
+              <span
+                class="material-symbols-outlined"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >bolt</span
+              >
+            </div>
+            <span class="font-label font-medium text-sm">Electricity</span>
+          </div>
+          <!-- Gas -->
+          <div
+            class="bg-surface-container-low p-6 rounded-xl flex flex-col items-center justify-center gap-4 hover:bg-surface-container-highest transition-colors cursor-pointer group"
+          >
+            <div
+              class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center text-secondary group-hover:scale-110 transition-transform"
+            >
+              <span
+                class="material-symbols-outlined"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >mode_fan</span
+              >
+            </div>
+            <span class="font-label font-medium text-sm">Gas</span>
+          </div>
+          <!-- Internet -->
+          <div
+            class="bg-surface-container-low p-6 rounded-xl flex flex-col items-center justify-center gap-4 hover:bg-surface-container-highest transition-colors cursor-pointer group"
+          >
+            <div
+              class="w-12 h-12 rounded-full bg-tertiary/10 flex items-center justify-center text-tertiary group-hover:scale-110 transition-transform"
+            >
+              <span
+                class="material-symbols-outlined"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >router</span
+              >
+            </div>
+            <span class="font-label font-medium text-sm">Internet</span>
+          </div>
+          <!-- Water -->
+          <div
+            class="bg-surface-container-low p-6 rounded-xl flex flex-col items-center justify-center gap-4 hover:bg-surface-container-highest transition-colors cursor-pointer group"
+          >
+            <div
+              class="w-12 h-12 rounded-full bg-on-primary-container/10 flex items-center justify-center text-on-primary-container group-hover:scale-110 transition-transform"
+            >
+              <span
+                class="material-symbols-outlined"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >water_drop</span
+              >
+            </div>
+            <span class="font-label font-medium text-sm">Water</span>
+          </div>
+        </div>
+      </section>
+      <!-- Featured Billers Section -->
+      <section class="mb-12">
+        <h2 class="font-headline font-bold text-lg text-primary mb-6">
+          Popular Billers
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- KE -->
+          <div
+            class="bg-surface-container-highest p-5 rounded-xl flex items-center gap-4 hover:translate-y-[-4px] transition-all duration-300"
+          >
+            <div
+              class="w-14 h-14 bg-white rounded-lg flex items-center justify-center p-2 shadow-xl"
+            >
+              <img
+                alt="K-Electric"
+                class="w-full h-full object-contain"
+                data-alt="Graphic representation of a bolt of lightning against a high-contrast dark sky to represent energy and power"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6Y2lSy-oSPfnk2Gqlve9P5whLLN48Qw0_3kX-VJIn2D0S6O5CGV3T__upSBqYHehJ_aKfA_f0L6akZsws6m4EV8RJ9E8yQVI7p_POqVuONtjgIRZfF76OrAj5VOO8I30AQOdB4HKRyP5oqzH513zTb1TR5SYBUOr3wjmAmAn-Fpfm_RkNFzAlGAQtCZ-EIQbMQV11iXB73oDnYs1-3_XYQkASk1DydDydUZZ6ZV6rJdUZLNXV59qa7oDEekhii1kEqheDepQ5xw4"
+              />
+            </div>
+            <div class="flex-1">
+              <h3 class="font-bold text-white leading-tight">K-Electric</h3>
+              <p class="text-xs text-on-surface-variant">
+                Electricity Provider
+              </p>
+            </div>
+            <span class="material-symbols-outlined text-secondary"
+              >chevron_right</span
+            >
+          </div>
+          <!-- SNGPL -->
+          <div
+            class="bg-surface-container-highest p-5 rounded-xl flex items-center gap-4 hover:translate-y-[-4px] transition-all duration-300"
+          >
+            <div
+              class="w-14 h-14 bg-white rounded-lg flex items-center justify-center p-2 shadow-xl"
+            >
+              <img
+                alt="SNGPL"
+                class="w-full h-full object-contain"
+                data-alt="Stylized macro shot of a blue gas flame burning brightly in a dark environment"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSpACvxUhoHULLnNrSAev_PY-xR7GI6AP8TQ3r1aUJ_IHk47aiXyBwMBHZP32f_WqH0c5YVZz-cR6nZHTvX7jGZVy7o3qStVLma7WjJMJcWzvhMkXHMcKHCgbewGPSkesHGOVu70bQaTyQVUUZ-0zT0a5LXqqqb1HzMcLPd8dO4PoGBNDfv2QjkdNY_TNliSzX3x3tG-Gn_FB0BadpiXwoJPAm5SiK2vJpmFdyZl_kOwCbE09pogOUe1I-rAtm1hy9w0YxXO_rhrE"
+              />
+            </div>
+            <div class="flex-1">
+              <h3 class="font-bold text-white leading-tight">SNGPL</h3>
+              <p class="text-xs text-on-surface-variant">Gas Utility</p>
+            </div>
+            <span class="material-symbols-outlined text-secondary"
+              >chevron_right</span
+            >
+          </div>
+          <!-- PTCL -->
+          <div
+            class="bg-surface-container-highest p-5 rounded-xl flex items-center gap-4 hover:translate-y-[-4px] transition-all duration-300"
+          >
+            <div
+              class="w-14 h-14 bg-white rounded-lg flex items-center justify-center p-2 shadow-xl"
+            >
+              <img
+                alt="PTCL"
+                class="w-full h-full object-contain"
+                data-alt="Modern geometric pattern of blue and white lines representing high-speed connectivity and internet cables"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiC8JG1NczWlCieJuOrg2Wux1R3rHY8WcLaj0qGVOugaV7SFbxQLeDvH8C_f-3L9Dwm6KOVzB9ev25y_O6EEY1pIQLFlEzIVcVMC06R1zFXYaP4Hk6fJYVhL1QAIBp0R6vBgU7ORmQfFuUQpGgq2wOJaE52DvCUYsde7QSaB1fkDhHSRtjxnH5AMO9ljTgDIWbbAHnzHuThayoxip6OVO0LMBX0UYNn7O5Dw4eZG_2je201JxQrJyr4hy8Nkx_0zfw_jp6rnTPcZI"
+              />
+            </div>
+            <div class="flex-1">
+              <h3 class="font-bold text-white leading-tight">PTCL</h3>
+              <p class="text-xs text-on-surface-variant">
+                Broadband &amp; Landline
+              </p>
+            </div>
+            <span class="material-symbols-outlined text-secondary"
+              >chevron_right</span
+            >
+          </div>
+        </div>
+      </section>
+      <!-- Recent Bills / History Asymmetric Layout -->
+      <section class="mb-12">
+        <div class="flex justify-between items-center mb-6">
+          <h2 class="font-headline font-bold text-lg text-primary">
+            Recent Payments
+          </h2>
+        </div>
+        <div class="space-y-4">
+          <div
+            class="bg-surface-container-low p-6 rounded-xl border-l-4 border-secondary flex flex-wrap md:flex-nowrap items-center justify-between gap-6"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="w-10 h-10 rounded-full bg-secondary-container/20 flex items-center justify-center text-secondary"
+              >
+                <span class="material-symbols-outlined">check_circle</span>
+              </div>
+              <div>
+                <p
+                  class="text-xs text-on-surface-variant uppercase tracking-widest font-bold"
+                >
+                  Paid on Oct 12
+                </p>
+                <h4 class="font-bold text-white">K-Electric (Home)</h4>
+              </div>
+            </div>
+            <div class="text-right">
+              <div class="font-headline font-bold text-xl text-white">
+                <span
+                  class="text-xs text-on-surface-variant font-label align-top mr-1"
+                  >PKR</span
+                >12,450<span class="text-xs opacity-50">.00</span>
+              </div>
+              <span
+                class="text-[10px] bg-secondary/10 text-secondary px-2 py-1 rounded-full uppercase font-bold tracking-tighter"
+                >SBP Regulated</span
+              >
+            </div>
+          </div>
+          <div
+            class="bg-surface-container-low p-6 rounded-xl border-l-4 border-tertiary flex flex-wrap md:flex-nowrap items-center justify-between gap-6"
+          >
+            <div class="flex items-center gap-4">
+              <div
+                class="w-10 h-10 rounded-full bg-tertiary-container/20 flex items-center justify-center text-tertiary"
+              >
+                <span class="material-symbols-outlined">check_circle</span>
+              </div>
+              <div>
+                <p
+                  class="text-xs text-on-surface-variant uppercase tracking-widest font-bold"
+                >
+                  Paid on Oct 05
+                </p>
+                <h4 class="font-bold text-white">PTCL Broadband</h4>
+              </div>
+            </div>
+            <div class="text-right">
+              <div class="font-headline font-bold text-xl text-white">
+                <span
+                  class="text-xs text-on-surface-variant font-label align-top mr-1"
+                  >PKR</span
+                >3,200<span class="text-xs opacity-50">.00</span>
+              </div>
+              <span
+                class="text-[10px] bg-secondary/10 text-secondary px-2 py-1 rounded-full uppercase font-bold tracking-tighter"
+                >Instant</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Promotional Banner -->
+      <div
+        class="relative rounded-xl overflow-hidden h-40 group cursor-pointer"
+      >
+        <img
+          class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+          data-alt="Abstract vibrant background with flowing teal and deep blue waves and subtle lighting effects"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuAX3gwcdsfl9KUiQrUGr5CM-vtV7vdLM-xEgJERhT6TrXkrZd8gDOjW51to9aocZWgWHy1oMVobyHJjbbk-2RBx51Y-fI0RfTLhhFhhc7O_jgkHPKBzggG4U8UMTCuLUphnQ6980Ktc0dMxjCL_KWMViVIU-Inr39TMcS1wh_HQNGOYcbReWiBushChK_VPAJFdVVcazs2NW0SS3lxFAhr34HOwJ1UtknNZ4AcMLCEEXBtaPm4rIo3roMObOVk_eM3liasvN0ssy4E"
+        />
+        <div
+          class="absolute inset-0 bg-gradient-to-r from-primary-container/90 to-transparent flex flex-col justify-center px-8"
+        >
+          <span
+            class="text-[10px] bg-secondary text-on-secondary px-2 py-1 rounded-md w-fit mb-2 font-bold uppercase"
+            >Reward</span
+          >
+          <h3 class="font-headline font-bold text-xl text-white">
+            Cashback on Gas Bills
+          </h3>
+          <p class="text-sm text-primary max-w-xs">
+            Pay your SNGPL or SSGC bill and get up to PKR 500 back.
+          </p>
+        </div>
+      </div>
+    </main>
+    <!-- BottomNavBar -->
+    <nav
+      class="fixed bottom-0 left-0 w-full z-50 bg-[#0e141a]/70 backdrop-blur-[24px] border-t border-white/5 shadow-[0px_-10px_40px_rgba(0,0,0,0.2)]"
+    >
+      <div class="flex justify-around items-center h-20 pb-safe px-4">
+        <a
+          class="flex flex-col items-center justify-center text-slate-500 hover:text-[#aec7f6] transition-all active:translate-y-[-2px] transition-all duration-300"
+          href="#"
+        >
+          <span class="material-symbols-outlined">home</span>
+          <span
+            class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1"
+            >Home</span
+          >
+        </a>
+        <a
+          class="flex flex-col items-center justify-center text-[#44ddc1] scale-110 active:translate-y-[-2px] transition-all duration-300"
+          href="#"
+        >
+          <span
+            class="material-symbols-outlined"
+            style="font-variation-settings: &quot;FILL&quot; 1"
+            >payments</span
+          >
+          <span
+            class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1"
+            >Pay</span
+          >
+        </a>
+        <a
+          class="flex flex-col items-center justify-center text-slate-500 hover:text-[#aec7f6] transition-all active:translate-y-[-2px] transition-all duration-300"
+          href="#"
+        >
+          <span class="material-symbols-outlined">credit_card</span>
+          <span
+            class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1"
+            >Cards</span
+          >
+        </a>
+        <a
+          class="flex flex-col items-center justify-center text-slate-500 hover:text-[#aec7f6] transition-all active:translate-y-[-2px] transition-all duration-300"
+          href="#"
+        >
+          <span class="material-symbols-outlined">settings</span>
+          <span
+            class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1"
+            >Settings</span
+          >
+        </a>
+      </div>
+    </nav>
+  </body>
+</html>
+
+<!-- Bill Payments -->
+<html class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-container": "#708ab5",
+              "surface-container-high": "#252b31",
+              secondary: "#44ddc1",
+              "on-tertiary-container": "#9270ff",
+              "inverse-primary": "#465f88",
+              "surface-container": "#1a2027",
+              "surface-container-lowest": "#090f15",
+              "on-tertiary": "#370096",
+              "error-container": "#93000a",
+              "surface-dim": "#0e141a",
+              "secondary-fixed": "#68fadd",
+              "tertiary-container": "#26006e",
+              "surface-container-low": "#161c22",
+              "on-error": "#690005",
+              "primary-container": "#002147",
+              "tertiary-fixed": "#e8deff",
+              "secondary-container": "#00bea4",
+              "tertiary-fixed-dim": "#cdbdff",
+              tertiary: "#cdbdff",
+              error: "#ffb4ab",
+              "on-secondary": "#00382f",
+              outline: "#8e9099",
+              "on-primary": "#143057",
+              "surface-tint": "#aec7f6",
+              "primary-fixed-dim": "#aec7f6",
+              "secondary-fixed-dim": "#44ddc1",
+              "on-secondary-fixed": "#00201a",
+              "on-tertiary-fixed-variant": "#4f00d0",
+              "inverse-surface": "#dde3ec",
+              "on-background": "#dde3ec",
+              "surface-container-highest": "#2f353c",
+              "on-secondary-fixed-variant": "#005145",
+              background: "#0e141a",
+              surface: "#0e141a",
+              primary: "#aec7f6",
+              "on-error-container": "#ffdad6",
+              "surface-variant": "#2f353c",
+              "primary-fixed": "#d6e3ff",
+              "outline-variant": "#44474e",
+              "inverse-on-surface": "#2b3138",
+              "surface-bright": "#343a41",
+              "on-secondary-container": "#00463b",
+              "on-tertiary-fixed": "#20005f",
+              "on-surface": "#dde3ec",
+              "on-primary-fixed": "#001b3d",
+              "on-surface-variant": "#c4c6cf",
+              "on-primary-fixed-variant": "#2d476f",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            fontFamily: {
+              headline: ["Manrope", "sans-serif"],
+              body: ["Inter", "sans-serif"],
+              label: ["Inter", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .glass-effect {
+        background: rgba(14, 20, 26, 0.7);
+        backdrop-filter: blur(24px);
+        -webkit-backdrop-filter: blur(24px);
+      }
+      .gradient-bg {
+        background: radial-gradient(
+          circle at top right,
+          #1a2027 0%,
+          #0e141a 100%
+        );
+      }
+      .logo-gradient {
+        background: linear-gradient(135deg, #aec7f6 0%, #44ddc1 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-surface font-body overflow-hidden">
+    <!-- Splash Screen Container -->
+    <main
+      class="relative h-screen w-full flex flex-col items-center justify-center gradient-bg overflow-hidden"
+    >
+      <!-- Ambient Decorative Elements -->
+      <div
+        class="absolute top-[-10%] right-[-10%] w-[500px] h-[500px] rounded-full bg-primary/5 blur-[120px]"
+      ></div>
+      <div
+        class="absolute bottom-[-20%] left-[-10%] w-[600px] h-[600px] rounded-full bg-secondary/5 blur-[120px]"
+      ></div>
+      <!-- Central Brand Cluster -->
+      <div class="relative z-10 flex flex-col items-center justify-center">
+        <!-- Icon Container with Glassmorphism -->
+        <div
+          class="mb-8 p-6 glass-effect rounded-xl shadow-[0px_20px_40px_rgba(0,0,0,0.06)] border border-outline-variant/10"
+        >
+          <div
+            class="w-16 h-16 flex items-center justify-center bg-gradient-to-br from-primary to-secondary rounded-lg"
+          >
+            <span
+              class="material-symbols-outlined text-on-primary text-4xl"
+              data-weight="fill"
+              style="font-variation-settings: &quot;FILL&quot; 1"
+            >
+              account_balance
+            </span>
+          </div>
+        </div>
+        <!-- Typography Brand -->
+        <div class="text-center">
+          <h1
+            class="font-headline font-black text-5xl tracking-tighter logo-gradient mb-2"
+          >
+            BankAlone
+          </h1>
+          <p
+            class="font-body text-on-surface-variant tracking-[0.2em] uppercase text-[10px] font-semibold opacity-60"
+          >
+            The Sovereign Ledger
+          </p>
+        </div>
+      </div>
+      <!-- Bottom Security Badge -->
+      <div class="absolute bottom-12 z-10 flex flex-col items-center space-y-4">
+        <!-- Loading Indicator (Static Representation) -->
+        <div
+          class="w-48 h-1 bg-surface-container-highest rounded-full overflow-hidden"
+        >
+          <div
+            class="h-full w-1/3 bg-gradient-to-r from-primary to-secondary rounded-full"
+          ></div>
+        </div>
+        <div
+          class="flex items-center gap-3 px-4 py-2 bg-secondary/5 rounded-full border border-secondary/10"
+        >
+          <span
+            class="material-symbols-outlined text-secondary text-sm"
+            style="font-variation-settings: &quot;opsz&quot; 20"
+          >
+            verified_user
+          </span>
+          <span
+            class="font-label text-on-surface-variant text-[11px] font-medium tracking-wide"
+          >
+            Powered by Bank-grade Security
+          </span>
+        </div>
+      </div>
+      <!-- Background Textured Pattern (Subtle Detail) -->
+      <div
+        class="absolute inset-0 opacity-[0.03] pointer-events-none"
+        data-alt="subtle geometric cube pattern overlay providing texture and depth to a dark blue aesthetic interface"
+        style="
+          background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuBnyI48tPUTTcA6B983R_XuA2XPlNKOcog2mV34Meh_5t84xvC3ZviG36XRNw5i1enL7Ykv3NUffl_aiyYNOgC2DWKC4UQaAZd-nMqNMci0pnDayf1ddUPQ40M7VORjAh4bMUx5v5LPzX7wiTvxCqoJPbIE9Ah80FXzKRe2vTpP2T7ji4x0NlE3Zb71zHPDE4Xack4gcPiPWUaSp_IollojYeja3oSiVB6BrfVCyyXlPVT4LApRnbsLHZFNPOmnDmphNKhNRkurE0Q&quot;);
+        "
+      ></div>
+      <!-- Abstract Shape Decor -->
+      <div
+        class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full pointer-events-none"
+      >
+        <svg
+          class="w-full h-full"
+          preserveaspectratio="none"
+          viewbox="0 0 100 100"
+        >
+          <path
+            d="M0,100 C20,80 50,110 100,80 L100,100 Z"
+            fill="rgba(68, 221, 193, 0.02)"
+          ></path>
+          <path
+            d="M0,0 C30,20 70,-10 100,20 L100,0 Z"
+            fill="rgba(174, 199, 246, 0.02)"
+          ></path>
+        </svg>
+      </div>
+    </main>
+  </body>
+</html>
+
+<!-- Splash Screen -->
+<!doctype html>
+
+<html class="dark" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>BankAlone - Sovereign Cards</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-container": "#708ab5",
+              "surface-container-high": "#252b31",
+              secondary: "#44ddc1",
+              "on-tertiary-container": "#9270ff",
+              "inverse-primary": "#465f88",
+              "surface-container": "#1a2027",
+              "surface-container-lowest": "#090f15",
+              "on-tertiary": "#370096",
+              "error-container": "#93000a",
+              "surface-dim": "#0e141a",
+              "secondary-fixed": "#68fadd",
+              "tertiary-container": "#26006e",
+              "surface-container-low": "#161c22",
+              "on-error": "#690005",
+              "primary-container": "#002147",
+              "tertiary-fixed": "#e8deff",
+              "secondary-container": "#00bea4",
+              "tertiary-fixed-dim": "#cdbdff",
+              tertiary: "#cdbdff",
+              error: "#ffb4ab",
+              "on-secondary": "#00382f",
+              outline: "#8e9099",
+              "on-primary": "#143057",
+              "surface-tint": "#aec7f6",
+              "primary-fixed-dim": "#aec7f6",
+              "secondary-fixed-dim": "#44ddc1",
+              "on-secondary-fixed": "#00201a",
+              "on-tertiary-fixed-variant": "#4f00d0",
+              "inverse-surface": "#dde3ec",
+              "on-background": "#dde3ec",
+              "surface-container-highest": "#2f353c",
+              "on-secondary-fixed-variant": "#005145",
+              background: "#0e141a",
+              surface: "#0e141a",
+              primary: "#aec7f6",
+              "on-error-container": "#ffdad6",
+              "surface-variant": "#2f353c",
+              "primary-fixed": "#d6e3ff",
+              "outline-variant": "#44474e",
+              "inverse-on-surface": "#2b3138",
+              "surface-bright": "#343a41",
+              "on-secondary-container": "#00463b",
+              "on-tertiary-fixed": "#20005f",
+              "on-surface": "#dde3ec",
+              "on-primary-fixed": "#001b3d",
+              "on-surface-variant": "#c4c6cf",
+              "on-primary-fixed-variant": "#2d476f",
+            },
+            borderRadius: {
+              DEFAULT: "0.375rem",
+              lg: "0.375rem",
+              xl: "0.5rem",
+              full: "9999px",
+            },
+            fontFamily: {
+              headline: ["Manrope", "sans-serif"],
+              body: ["Inter", "sans-serif"],
+              label: ["Inter", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .glass-card {
+        background: linear-gradient(
+          135deg,
+          rgba(174, 199, 246, 0.1) 0%,
+          rgba(68, 221, 193, 0.1) 100%
+        );
+        backdrop-filter: blur(24px);
+      }
+      .editorial-shadow {
+        box-shadow: 0px 20px 40px rgba(0, 0, 0, 0.06);
+      }
+      .premium-gradient {
+        background: linear-gradient(135deg, #aec7f6 0%, #44ddc1 100%);
+      }
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-surface text-on-surface font-body min-h-screen pb-32">
+    <!-- TopAppBar -->
+    <header
+      class="fixed top-0 left-0 w-full z-50 bg-[#0e141a]/70 backdrop-blur-[24px] flex justify-between items-center px-6 py-4 shadow-[0px_20px_40px_rgba(0,0,0,0.06)]"
+    >
+      <div class="flex items-center gap-3">
+        <div
+          class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden"
+        >
+          <img
+            class="w-full h-full object-cover"
+            data-alt="professional portrait of a confident man in a dark tailored suit with soft studio lighting"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBA_ETfIMoPRNJXWJz3S0Ku9dJuRA7d6HLlOONSE71UJcYG3LDpKn-7mPcsrYkCyTpv4xad43CMmhjDwQVdIqqNorBEZbnaBHMvr_HvSdnWODIID0oP0wEEScsAWm8oPuk_F571D_Piwc5F06EnmXHfGoIciNpU0ZP0ZZ5kvil2DHO-3dnbPNZpr18IY9lB9D_KBlUSo1vvYBC54-B5DtbgWJefDXtAOP-LtxBaK6Ajikjx-YgvFOVOl1t-t-6hox_MRjV1WxK0lJw"
+          />
+        </div>
+        <span
+          class="text-white font-headline font-black tracking-tighter text-lg"
+          >BankAlone</span
+        >
+      </div>
+      <div class="flex items-center gap-4">
+        <button
+          class="text-primary hover:bg-white/5 transition-colors p-2 rounded-lg active:scale-95 transition-transform duration-200"
+        >
+          <span class="material-symbols-outlined">notifications</span>
+        </button>
+      </div>
+    </header>
+    <main class="pt-24 px-6 max-w-lg mx-auto">
+      <!-- Editorial Header -->
+      <section class="mb-12">
+        <p
+          class="text-secondary font-label text-xs uppercase tracking-[0.2em] mb-2"
+        >
+          My Assets
+        </p>
+        <h1
+          class="font-headline font-extrabold text-4xl text-on-surface leading-tight mb-1"
+        >
+          Virtual Ledger
+        </h1>
+        <p class="text-on-surface-variant text-sm">
+          Managing your Sovereign Debit access.
+        </p>
+      </section>
+      <!-- The Virtual Card (Hero) -->
+      <section class="relative mb-10 group">
+        <div
+          class="absolute -inset-4 bg-gradient-to-tr from-secondary/10 via-transparent to-tertiary/10 rounded-[2rem] blur-3xl opacity-50"
+        ></div>
+        <div
+          class="relative w-full aspect-[1.586/1] rounded-xl overflow-hidden glass-card p-8 flex flex-col justify-between border border-white/5 shadow-2xl"
+        >
+          <!-- Card Background Texture -->
+          <div class="absolute inset-0 z-0 opacity-40">
+            <img
+              class="w-full h-full object-cover"
+              data-alt="abstract flowing liquid waves in deep teal and royal purple with a subtle grainy film texture"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOtQquxjtjLlBj6gSsB5Qpi9nQtd9q_Z6qR254qAkDFQ4IsKpLGgAnoQ6g9TKGO_7b2wxdlpFQN9pKjeITQa_7giCtPmPwruQCrnXxo4i7-DDE12nIilBJX8lI62qdZ0vIO5lNCFiYS4TlzAwT5YE-kzgyWWPy0DJjKqaKmlVd95R5xVMdFQ62sN5--Vt-zvFPvMMZhEA2A4BjXk-_TUJWM9cM__vtYqm71fP4hpIu840Ns-3Lf4uk6n0pphYhQwW717iQz-ZSVGE"
+            />
+          </div>
+          <!-- Card Content -->
+          <div class="relative z-10 flex justify-between items-start">
+            <div>
+              <p
+                class="text-[10px] uppercase tracking-widest text-primary font-bold"
+              >
+                BankAlone Premium
+              </p>
+              <p class="text-lg font-headline font-bold mt-1">
+                Sovereign Debit
+              </p>
+            </div>
+            <div class="w-12 h-8">
+              <svg
+                class="w-full h-full opacity-80"
+                fill="none"
+                viewbox="0 0 48 32"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle
+                  cx="16"
+                  cy="16"
+                  fill="#aec7f6"
+                  fill-opacity="0.8"
+                  r="16"
+                ></circle>
+                <circle
+                  cx="32"
+                  cy="16"
+                  fill="#44ddc1"
+                  fill-opacity="0.8"
+                  r="16"
+                ></circle>
+              </svg>
+            </div>
+          </div>
+          <div class="relative z-10">
+            <div class="flex items-center gap-4 mb-4">
+              <span class="font-headline text-2xl tracking-[0.15em] font-medium"
+                >••••</span
+              >
+              <span class="font-headline text-2xl tracking-[0.15em] font-medium"
+                >••••</span
+              >
+              <span class="font-headline text-2xl tracking-[0.15em] font-medium"
+                >••••</span
+              >
+              <span class="font-headline text-2xl tracking-[0.15em] font-medium"
+                >8842</span
+              >
+            </div>
+            <div class="flex gap-8">
+              <div>
+                <p
+                  class="text-[8px] uppercase tracking-widest text-on-surface-variant mb-1"
+                >
+                  Expiry
+                </p>
+                <p class="font-headline text-sm font-bold">12/28</p>
+              </div>
+              <div>
+                <p
+                  class="text-[8px] uppercase tracking-widest text-on-surface-variant mb-1"
+                >
+                  CVV
+                </p>
+                <p class="font-headline text-sm font-bold tracking-widest">
+                  •••
+                </p>
+              </div>
+            </div>
+          </div>
+          <button
+            class="absolute bottom-6 right-6 flex items-center gap-2 bg-white/10 hover:bg-white/20 transition-all backdrop-blur-md px-4 py-2 rounded-full active:scale-95"
+          >
+            <span class="material-symbols-outlined text-sm">visibility</span>
+            <span class="text-[10px] font-bold uppercase tracking-wider"
+              >Reveal Details</span
+            >
+          </button>
+        </div>
+      </section>
+      <!-- Management Bento Grid -->
+      <section class="grid grid-cols-2 gap-4 mb-12">
+        <!-- Freeze Card -->
+        <div
+          class="col-span-2 bg-surface-container-low rounded-xl p-5 flex justify-between items-center group active:scale-[0.98] transition-all"
+        >
+          <div class="flex items-center gap-4">
+            <div
+              class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center text-error group-hover:bg-error/10 transition-colors"
+            >
+              <span class="material-symbols-outlined">ac_unit</span>
+            </div>
+            <div>
+              <h3 class="font-headline font-bold text-sm">Freeze Card</h3>
+              <p class="text-xs text-on-surface-variant">
+                Temporarily disable access
+              </p>
+            </div>
+          </div>
+          <div
+            class="w-12 h-6 bg-surface-container-highest rounded-full p-1 flex items-center transition-all cursor-pointer"
+          >
+            <div class="w-4 h-4 bg-outline rounded-full transition-all"></div>
+          </div>
+        </div>
+        <!-- Change PIN -->
+        <div
+          class="bg-surface-container-low rounded-xl p-5 group hover:bg-surface-container-high transition-all cursor-pointer"
+        >
+          <div
+            class="w-10 h-10 rounded-lg bg-tertiary-container flex items-center justify-center text-tertiary mb-4"
+          >
+            <span class="material-symbols-outlined">lock_reset</span>
+          </div>
+          <h3 class="font-headline font-bold text-sm mb-1">Change PIN</h3>
+          <p
+            class="text-[10px] text-on-surface-variant uppercase tracking-wider"
+          >
+            Security Update
+          </p>
+        </div>
+        <!-- Spending Limits -->
+        <div
+          class="bg-surface-container-low rounded-xl p-5 group hover:bg-surface-container-high transition-all cursor-pointer"
+        >
+          <div
+            class="w-10 h-10 rounded-lg bg-primary-container flex items-center justify-center text-primary mb-4"
+          >
+            <span class="material-symbols-outlined">analytics</span>
+          </div>
+          <h3 class="font-headline font-bold text-sm mb-1">Limits</h3>
+          <p
+            class="text-[10px] text-on-surface-variant uppercase tracking-wider"
+          >
+            Monthly Cap
+          </p>
+        </div>
+        <!-- Detailed Spending Control -->
+        <div class="col-span-2 bg-surface-container-low rounded-xl p-6">
+          <div class="flex justify-between items-end mb-6">
+            <div>
+              <p
+                class="text-[10px] uppercase tracking-[0.15em] text-on-surface-variant mb-1"
+              >
+                Monthly Spending
+              </p>
+              <div class="flex items-baseline gap-1">
+                <span class="text-xs text-on-surface-variant font-medium"
+                  >PKR</span
+                >
+                <span
+                  class="text-2xl font-headline font-extrabold tracking-tight"
+                  >42,500</span
+                >
+              </div>
+            </div>
+            <p class="text-xs font-bold text-secondary">8% used</p>
+          </div>
+          <div
+            class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden"
+          >
+            <div class="w-[8%] h-full premium-gradient rounded-full"></div>
+          </div>
+          <div
+            class="mt-6 flex justify-between items-center pt-6 border-t border-white/5"
+          >
+            <span class="text-xs font-medium text-on-surface-variant italic"
+              >Max limit: PKR 500,000</span
+            >
+            <button
+              class="text-secondary font-bold text-xs uppercase tracking-widest hover:underline"
+            >
+              Adjust
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- Security Badge -->
+      <div class="flex justify-center mb-8">
+        <div
+          class="inline-flex items-center gap-2 bg-secondary/10 px-4 py-2 rounded-full"
+        >
+          <span
+            class="material-symbols-outlined text-secondary text-sm"
+            style="font-variation-settings: &quot;FILL&quot; 1"
+            >verified_user</span
+          >
+          <span
+            class="text-[10px] font-bold text-secondary uppercase tracking-[0.1em]"
+            >SBP Regulated &amp; Insured</span
+          >
+        </div>
+      </div>
+    </main>
+    <!-- BottomNavBar -->
+    <nav
+      class="fixed bottom-0 left-0 w-full z-50 bg-[#0e141a]/70 backdrop-blur-[24px] border-t border-white/5 flex justify-around items-center h-20 pb-safe px-4 shadow-[0px_-10px_40px_rgba(0,0,0,0.2)]"
+    >
+      <a
+        class="flex flex-col items-center justify-center text-slate-500 hover:text-[#aec7f6] transition-all active:translate-y-[-2px]"
+        href="#"
+      >
+        <span class="material-symbols-outlined">home</span>
+        <span
+          class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1"
+          >Home</span
+        >
+      </a>
+      <a
+        class="flex flex-col items-center justify-center text-slate-500 hover:text-[#aec7f6] transition-all active:translate-y-[-2px]"
+        href="#"
+      >
+        <span class="material-symbols-outlined">payments</span>
+        <span
+          class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1"
+          >Pay</span
+        >
+      </a>
+      <a
+        class="flex flex-col items-center justify-center text-[#44ddc1] scale-110 active:translate-y-[-2px]"
+        href="#"
+      >
+        <span
+          class="material-symbols-outlined"
+          style="font-variation-settings: &quot;FILL&quot; 1"
+          >credit_card</span
+        >
+        <span
+          class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1"
+          >Cards</span
+        >
+      </a>
+      <a
+        class="flex flex-col items-center justify-center text-slate-500 hover:text-[#aec7f6] transition-all active:translate-y-[-2px]"
+        href="#"
+      >
+        <span class="material-symbols-outlined">settings</span>
+        <span
+          class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1"
+          >Settings</span
+        >
+      </a>
+    </nav>
+  </body>
+</html>
+
+<!-- Cards Section -->
+<!doctype html>
+
+<html class="dark" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>BankAlone - Send Money</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-container": "#708ab5",
+              "surface-container-high": "#252b31",
+              secondary: "#44ddc1",
+              "on-tertiary-container": "#9270ff",
+              "inverse-primary": "#465f88",
+              "surface-container": "#1a2027",
+              "surface-container-lowest": "#090f15",
+              "on-tertiary": "#370096",
+              "error-container": "#93000a",
+              "surface-dim": "#0e141a",
+              "secondary-fixed": "#68fadd",
+              "tertiary-container": "#26006e",
+              "surface-container-low": "#161c22",
+              "on-error": "#690005",
+              "primary-container": "#002147",
+              "tertiary-fixed": "#e8deff",
+              "secondary-container": "#00bea4",
+              "tertiary-fixed-dim": "#cdbdff",
+              tertiary: "#cdbdff",
+              error: "#ffb4ab",
+              "on-secondary": "#00382f",
+              outline: "#8e9099",
+              "on-primary": "#143057",
+              "surface-tint": "#aec7f6",
+              "primary-fixed-dim": "#aec7f6",
+              "secondary-fixed-dim": "#44ddc1",
+              "on-secondary-fixed": "#00201a",
+              "on-tertiary-fixed-variant": "#4f00d0",
+              "inverse-surface": "#dde3ec",
+              "on-background": "#dde3ec",
+              "surface-container-highest": "#2f353c",
+              "on-secondary-fixed-variant": "#005145",
+              background: "#0e141a",
+              surface: "#0e141a",
+              primary: "#aec7f6",
+              "on-error-container": "#ffdad6",
+              "surface-variant": "#2f353c",
+              "primary-fixed": "#d6e3ff",
+              "outline-variant": "#44474e",
+              "inverse-on-surface": "#2b3138",
+              "surface-bright": "#343a41",
+              "on-secondary-container": "#00463b",
+              "on-tertiary-fixed": "#20005f",
+              "on-surface": "#dde3ec",
+              "on-primary-fixed": "#001b3d",
+              "on-surface-variant": "#c4c6cf",
+              "on-primary-fixed-variant": "#2d476f",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            fontFamily: {
+              headline: ["Manrope"],
+              body: ["Inter"],
+              label: ["Inter"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      .glass-panel {
+        background: rgba(14, 20, 26, 0.7);
+        backdrop-filter: blur(24px);
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-surface font-body text-on-surface selection:bg-secondary/30">
+    <!-- Top Navigation Anchor -->
+    <header
+      class="fixed top-0 left-0 w-full z-50 bg-[#0e141a]/70 backdrop-blur-[24px] shadow-none"
+    >
+      <div class="flex justify-between items-center px-6 py-4">
+        <div class="flex items-center gap-3">
+          <div
+            class="w-8 h-8 rounded-full overflow-hidden border border-white/10"
+          >
+            <img
+              alt="User profile"
+              class="w-full h-full object-cover"
+              data-alt="Professional portrait of a male user with a clean background, soft studio lighting, corporate profile style"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpSIfQoeUBRz-QD__sDy9rIHq8RKJZb5RiOUtjcwtnYYhRi03daDwQdv4BtY2X9N277UiTHz_-nrzmZJe8kysD3Evwju_CJg04UAEM2IGiKZH0W6MjMxjvN-VqqlZ9UbOME0K36_tEMo7kAw3tQnnS3uLhPgky5jJ3T3rfE72Zmx2kTchofuAvPHIQmZ_wPJrQuu55Z_tp1kfx0Tbmnf6vegvXMGeqGUG21nd048-wn8kkrp5ntjzju6x-Mv-GHwnxfXOX6h6BG1Q"
+            />
+          </div>
+          <span
+            class="text-white font-manrope font-black tracking-tighter text-lg"
+            >BankAlone</span
+          >
+        </div>
+        <div class="flex items-center gap-4">
+          <button
+            class="text-slate-400 hover:bg-white/5 transition-colors p-2 rounded-full active:scale-95 duration-200"
+          >
+            <span class="material-symbols-outlined">notifications</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main
+      class="min-h-screen pt-24 pb-32 px-6 max-w-lg mx-auto flex flex-col justify-between"
+    >
+      <!-- Recipient Header -->
+      <section class="mb-12">
+        <div
+          class="bg-surface-container-low rounded-xl p-6 flex items-center justify-between shadow-[0px_20px_40px_rgba(0,0,0,0.06)]"
+        >
+          <div class="flex items-center gap-4">
+            <div class="relative">
+              <img
+                alt="Recipient"
+                class="w-14 h-14 rounded-full object-cover border-2 border-secondary/20"
+                data-alt="Close-up portrait of a business woman smiling confidently, neutral professional office background, warm lighting"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAL-zZ77UuGDftYxjxVgVOpJyOI9-U2-Wy70DbqG34Ex-a82_jTseqBxQW7vGvCy0yE-KcEtH8JQapkTfwk9aj5PGpEt9XhLAIG1oYo5914yq64SoxwZe1rjsoM_h2cH8PuRQArnHfKSh2MgmmYe4f2WTnqh68yxPCOOMyLEKONBeTGpuB5AZHsMuzPqC5iidIHDSkxftU6Dphf8rgKMtuyA8cXReLL5irqgWOyKQKy-8NLVlbYOIa5F_3GB0lsZriCOuBgudsZ4Wc"
+              />
+              <div
+                class="absolute -bottom-1 -right-1 bg-surface-container-highest rounded-full p-1"
+              >
+                <span
+                  class="material-symbols-outlined text-[12px] text-secondary"
+                  style="font-variation-settings: &quot;FILL&quot; 1"
+                  >check_circle</span
+                >
+              </div>
+            </div>
+            <div>
+              <p class="font-headline font-bold text-lg text-primary">
+                Saba Ahmed
+              </p>
+              <p
+                class="text-on-surface-variant font-label text-xs tracking-wide"
+              >
+                HBL • **** 9283
+              </p>
+            </div>
+          </div>
+          <button
+            class="bg-surface-container-highest p-2 rounded-full active:scale-95 transition-all"
+          >
+            <span class="material-symbols-outlined text-outline">close</span>
+          </button>
+        </div>
+      </section>
+      <!-- Amount Display Section -->
+      <section
+        class="flex-grow flex flex-col items-center justify-center text-center"
+      >
+        <div class="mb-2">
+          <span
+            class="font-inter font-semibold text-secondary text-sm tracking-widest uppercase"
+            >Enter Amount</span
+          >
+        </div>
+        <div class="flex items-baseline gap-2">
+          <span class="font-headline text-2xl font-medium text-on-surface/50"
+            >PKR</span
+          >
+          <h1
+            class="font-headline font-extrabold text-6xl md:text-7xl tracking-tighter text-on-surface"
+          >
+            125,000<span class="opacity-50 text-4xl">.00</span>
+          </h1>
+        </div>
+        <!-- Security Badge -->
+        <div
+          class="mt-8 flex items-center gap-2 px-4 py-2 bg-secondary-container/10 rounded-full"
+        >
+          <span
+            class="material-symbols-outlined text-secondary text-sm"
+            style="font-variation-settings: &quot;FILL&quot; 1"
+            >verified_user</span
+          >
+          <span
+            class="text-[10px] font-inter font-bold tracking-widest uppercase text-secondary"
+            >SBP Regulated Transaction</span
+          >
+        </div>
+      </section>
+      <!-- Glassmorphic Keypad -->
+      <section class="mt-12 mb-8">
+        <div class="grid grid-cols-3 gap-4">
+          <!-- Row 1 -->
+          <button
+            class="bg-surface-container-highest h-16 flex items-center justify-center rounded-xl font-headline text-2xl font-bold text-on-surface active:bg-white/10 transition-colors"
+          >
+            1
+          </button>
+          <button
+            class="bg-surface-container-highest h-16 flex items-center justify-center rounded-xl font-headline text-2xl font-bold text-on-surface active:bg-white/10 transition-colors"
+          >
+            2
+          </button>
+          <button
+            class="bg-surface-container-highest h-16 flex items-center justify-center rounded-xl font-headline text-2xl font-bold text-on-surface active:bg-white/10 transition-colors"
+          >
+            3
+          </button>
+          <!-- Row 2 -->
+          <button
+            class="bg-surface-container-highest h-16 flex items-center justify-center rounded-xl font-headline text-2xl font-bold text-on-surface active:bg-white/10 transition-colors"
+          >
+            4
+          </button>
+          <button
+            class="bg-surface-container-highest h-16 flex items-center justify-center rounded-xl font-headline text-2xl font-bold text-on-surface active:bg-white/10 transition-colors"
+          >
+            5
+          </button>
+          <button
+            class="bg-surface-container-highest h-16 flex items-center justify-center rounded-xl font-headline text-2xl font-bold text-on-surface active:bg-white/10 transition-colors"
+          >
+            6
+          </button>
+          <!-- Row 3 -->
+          <button
+            class="bg-surface-container-highest h-16 flex items-center justify-center rounded-xl font-headline text-2xl font-bold text-on-surface active:bg-white/10 transition-colors"
+          >
+            7
+          </button>
+          <button
+            class="bg-surface-container-highest h-16 flex items-center justify-center rounded-xl font-headline text-2xl font-bold text-on-surface active:bg-white/10 transition-colors"
+          >
+            8
+          </button>
+          <button
+            class="bg-surface-container-highest h-16 flex items-center justify-center rounded-xl font-headline text-2xl font-bold text-on-surface active:bg-white/10 transition-colors"
+          >
+            9
+          </button>
+          <!-- Row 4 -->
+          <button
+            class="bg-transparent h-16 flex items-center justify-center rounded-xl font-headline text-2xl font-bold text-on-surface"
+          >
+            .
+          </button>
+          <button
+            class="bg-surface-container-highest h-16 flex items-center justify-center rounded-xl font-headline text-2xl font-bold text-on-surface active:bg-white/10 transition-colors"
+          >
+            0
+          </button>
+          <button
+            class="bg-transparent h-16 flex items-center justify-center rounded-xl font-headline text-2xl font-bold text-on-surface active:text-error transition-colors"
+          >
+            <span class="material-symbols-outlined">backspace</span>
+          </button>
+        </div>
+      </section>
+      <!-- CTA Button -->
+      <section class="pb-4">
+        <button
+          class="w-full h-14 bg-gradient-to-r from-primary to-secondary rounded-xl font-inter font-bold text-on-primary flex items-center justify-center gap-3 shadow-[0px_20px_40px_rgba(68,221,193,0.2)] active:scale-[0.98] transition-transform"
+        >
+          <span>Send Now</span>
+          <span class="material-symbols-outlined text-lg">arrow_forward</span>
+        </button>
+      </section>
+    </main>
+    <!-- Bottom Navigation Component -->
+    <nav
+      class="fixed bottom-0 left-0 w-full z-50 bg-[#0e141a]/70 backdrop-blur-[24px] border-t border-white/5"
+    >
+      <div class="flex justify-around items-center h-20 pb-safe px-4">
+        <a
+          class="flex flex-col items-center justify-center text-slate-500 hover:text-[#aec7f6] transition-all active:translate-y-[-2px]"
+          href="#"
+        >
+          <span class="material-symbols-outlined mb-1">home</span>
+          <span
+            class="font-inter text-[10px] uppercase tracking-widest font-semibold"
+            >Home</span
+          >
+        </a>
+        <a
+          class="flex flex-col items-center justify-center text-[#44ddc1] scale-110 active:translate-y-[-2px] transition-all"
+          href="#"
+        >
+          <span
+            class="material-symbols-outlined mb-1"
+            style="font-variation-settings: &quot;FILL&quot; 1"
+            >payments</span
+          >
+          <span
+            class="font-inter text-[10px] uppercase tracking-widest font-semibold"
+            >Pay</span
+          >
+        </a>
+        <a
+          class="flex flex-col items-center justify-center text-slate-500 hover:text-[#aec7f6] transition-all active:translate-y-[-2px]"
+          href="#"
+        >
+          <span class="material-symbols-outlined mb-1">credit_card</span>
+          <span
+            class="font-inter text-[10px] uppercase tracking-widest font-semibold"
+            >Cards</span
+          >
+        </a>
+        <a
+          class="flex flex-col items-center justify-center text-slate-500 hover:text-[#aec7f6] transition-all active:translate-y-[-2px]"
+          href="#"
+        >
+          <span class="material-symbols-outlined mb-1">settings</span>
+          <span
+            class="font-inter text-[10px] uppercase tracking-widest font-semibold"
+            >Settings</span
+          >
+        </a>
+      </div>
+    </nav>
+  </body>
+</html>
+
+<!-- Amount Entry -->
+<!doctype html>
+
+<html class="dark" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>BankAlone - Onboarding</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-container": "#708ab5",
+              "surface-container-high": "#252b31",
+              secondary: "#44ddc1",
+              "on-tertiary-container": "#9270ff",
+              "inverse-primary": "#465f88",
+              "surface-container": "#1a2027",
+              "surface-container-lowest": "#090f15",
+              "on-tertiary": "#370096",
+              "error-container": "#93000a",
+              "surface-dim": "#0e141a",
+              "secondary-fixed": "#68fadd",
+              "tertiary-container": "#26006e",
+              "surface-container-low": "#161c22",
+              "on-error": "#690005",
+              "primary-container": "#002147",
+              "tertiary-fixed": "#e8deff",
+              "secondary-container": "#00bea4",
+              "tertiary-fixed-dim": "#cdbdff",
+              tertiary: "#cdbdff",
+              error: "#ffb4ab",
+              "on-secondary": "#00382f",
+              outline: "#8e9099",
+              "on-primary": "#143057",
+              "surface-tint": "#aec7f6",
+              "primary-fixed-dim": "#aec7f6",
+              "secondary-fixed-dim": "#44ddc1",
+              "on-secondary-fixed": "#00201a",
+              "on-tertiary-fixed-variant": "#4f00d0",
+              "inverse-surface": "#dde3ec",
+              "on-background": "#dde3ec",
+              "surface-container-highest": "#2f353c",
+              "on-secondary-fixed-variant": "#005145",
+              background: "#0e141a",
+              surface: "#0e141a",
+              primary: "#aec7f6",
+              "on-error-container": "#ffdad6",
+              "surface-variant": "#2f353c",
+              "primary-fixed": "#d6e3ff",
+              "outline-variant": "#44474e",
+              "inverse-on-surface": "#2b3138",
+              "surface-bright": "#343a41",
+              "on-secondary-container": "#00463b",
+              "on-tertiary-fixed": "#20005f",
+              "on-surface": "#dde3ec",
+              "on-primary-fixed": "#001b3d",
+              "on-surface-variant": "#c4c6cf",
+              "on-primary-fixed-variant": "#2d476f",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            fontFamily: {
+              headline: ["Manrope"],
+              body: ["Inter"],
+              label: ["Inter"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .glass-panel {
+        background: rgba(14, 20, 26, 0.7);
+        backdrop-filter: blur(24px);
+        -webkit-backdrop-filter: blur(24px);
+      }
+      .signature-gradient {
+        background: linear-gradient(135deg, #aec7f6 0%, #44ddc1 100%);
+      }
+      .editorial-shadow {
+        box-shadow: 0px 20px 40px rgba(221, 227, 236, 0.06);
+      }
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body
+    class="bg-surface font-body text-on-surface selection:bg-secondary selection:text-on-secondary"
+  >
+    <!-- Top Navigation Anchor -->
+    <header
+      class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 py-4 bg-[#0e141a]/70 backdrop-blur-[24px]"
+    >
+      <div class="text-white font-headline font-black tracking-tighter text-lg">
+        BankAlone
+      </div>
+      <button
+        class="text-slate-400 font-label font-semibold text-sm uppercase tracking-widest hover:text-white transition-colors"
+      >
+        Skip
+      </button>
+    </header>
+    <main class="min-h-screen flex flex-col pt-20 pb-12 px-6 max-w-lg mx-auto">
+      <!-- Hero Visual Section -->
+      <section
+        class="flex-1 flex flex-col justify-center items-center relative py-8"
+      >
+        <!-- Background Decorative Glows -->
+        <div
+          class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-secondary/10 rounded-full blur-[100px]"
+        ></div>
+        <div
+          class="absolute top-1/3 right-0 w-40 h-40 bg-tertiary/10 rounded-full blur-[80px]"
+        ></div>
+        <!-- Main Illustration Container -->
+        <div
+          class="relative w-full aspect-square flex items-center justify-center"
+        >
+          <div
+            class="relative w-64 h-[480px] bg-surface-container-highest rounded-xl editorial-shadow overflow-hidden p-3 border border-white/5"
+          >
+            <!-- Phone Content Mockup -->
+            <div
+              class="w-full h-full bg-surface-container-low rounded-lg relative overflow-hidden flex flex-col"
+            >
+              <div
+                class="h-6 w-1/3 bg-surface-container-high mx-auto mt-2 rounded-full opacity-50"
+              ></div>
+              <div class="mt-12 px-4 space-y-4">
+                <div
+                  class="h-12 w-12 signature-gradient rounded-full flex items-center justify-center"
+                >
+                  <span class="material-symbols-outlined text-on-primary"
+                    >check</span
+                  >
+                </div>
+                <div class="space-y-2">
+                  <div class="h-3 w-3/4 bg-on-surface/10 rounded-full"></div>
+                  <div class="h-3 w-1/2 bg-on-surface/10 rounded-full"></div>
+                </div>
+                <div class="pt-8 flex justify-center">
+                  <!-- Floating Coin Visual -->
+                  <div
+                    class="w-20 h-20 rounded-full border-2 border-secondary flex items-center justify-center relative"
+                  >
+                    <span
+                      class="material-symbols-outlined text-secondary text-4xl"
+                      style="font-variation-settings: &quot;FILL&quot; 1"
+                      >monetization_on</span
+                    >
+                    <!-- Motion Lines -->
+                    <div
+                      class="absolute -top-4 -right-4 text-tertiary opacity-80"
+                    >
+                      <span class="material-symbols-outlined text-2xl"
+                        >auto_awesome</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Interface Elements -->
+              <div class="mt-auto p-4 space-y-2">
+                <div
+                  class="h-10 w-full bg-surface-container-high rounded-md"
+                ></div>
+                <div class="flex gap-2">
+                  <div
+                    class="h-10 flex-1 bg-surface-container-high rounded-md"
+                  ></div>
+                  <div
+                    class="h-10 flex-1 bg-surface-container-high rounded-md"
+                  ></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Floating Card Detail -->
+          <div
+            class="absolute bottom-12 -right-4 w-48 bg-surface-container-high/90 backdrop-blur-md p-4 rounded-xl editorial-shadow border border-white/10"
+          >
+            <div class="flex items-center gap-3">
+              <div
+                class="w-8 h-8 rounded-full bg-tertiary-container flex items-center justify-center"
+              >
+                <span class="material-symbols-outlined text-tertiary text-sm"
+                  >bolt</span
+                >
+              </div>
+              <div>
+                <p
+                  class="text-[10px] font-label text-on-surface/60 uppercase tracking-widest"
+                >
+                  Instant
+                </p>
+                <p class="text-xs font-bold font-headline">Transfer Success</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Content Section -->
+      <section class="mt-8 space-y-8">
+        <div class="space-y-4">
+          <div class="flex items-center gap-2">
+            <span
+              class="px-3 py-1 bg-secondary-container/20 text-secondary text-[10px] font-bold uppercase tracking-tighter rounded-full border border-secondary/20"
+            >
+              SBP Regulated
+            </span>
+            <div
+              class="h-px flex-1 bg-gradient-to-r from-secondary/20 to-transparent"
+            ></div>
+          </div>
+          <h1
+            class="text-4xl font-headline font-extrabold tracking-tight leading-[1.1]"
+          >
+            Fast &amp; <br />
+            <span class="text-secondary">Secure Transfers</span>
+          </h1>
+          <p
+            class="text-on-surface/70 font-body text-lg max-w-[90%] leading-relaxed"
+          >
+            Send money to anyone in Pakistan instantly. Experience zero-latency
+            financial freedom.
+          </p>
+        </div>
+        <!-- Stepper Indicators -->
+        <div class="flex gap-2">
+          <div class="h-1.5 w-8 signature-gradient rounded-full"></div>
+          <div
+            class="h-1.5 w-1.5 bg-surface-container-highest rounded-full"
+          ></div>
+          <div
+            class="h-1.5 w-1.5 bg-surface-container-highest rounded-full"
+          ></div>
+        </div>
+        <!-- Action Area -->
+        <div class="pt-4">
+          <button
+            class="w-full h-16 signature-gradient rounded-xl flex items-center justify-center gap-2 group transition-transform active:scale-95"
+          >
+            <span class="text-on-primary font-headline font-bold text-lg"
+              >Next</span
+            >
+            <span
+              class="material-symbols-outlined text-on-primary group-hover:translate-x-1 transition-transform"
+              >arrow_forward</span
+            >
+          </button>
+        </div>
+      </section>
+    </main>
+    <!-- Visual Polish: Decorative Grain/Noise (Subtle Overlay) -->
+    <div
+      class="pointer-events-none fixed inset-0 z-[100] opacity-[0.03] mix-blend-overlay"
+    >
+      <svg viewbox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <filter id="noiseFilter">
+          <feturbulence
+            basefrequency="0.65"
+            numoctaves="3"
+            stitchtiles="stitch"
+            type="fractalNoise"
+          ></feturbulence>
+        </filter>
+        <rect filter="url(#noiseFilter)" height="100%" width="100%"></rect>
+      </svg>
+    </div>
+  </body>
+</html>
+
+<!-- Onboarding 1 -->
+<!doctype html>
+
+<html class="dark" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>BankAlone | Secure Login</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-container": "#708ab5",
+              "surface-container-high": "#252b31",
+              secondary: "#44ddc1",
+              "on-tertiary-container": "#9270ff",
+              "inverse-primary": "#465f88",
+              "surface-container": "#1a2027",
+              "surface-container-lowest": "#090f15",
+              "on-tertiary": "#370096",
+              "error-container": "#93000a",
+              "surface-dim": "#0e141a",
+              "secondary-fixed": "#68fadd",
+              "tertiary-container": "#26006e",
+              "surface-container-low": "#161c22",
+              "on-error": "#690005",
+              "primary-container": "#002147",
+              "tertiary-fixed": "#e8deff",
+              "secondary-container": "#00bea4",
+              "tertiary-fixed-dim": "#cdbdff",
+              tertiary: "#cdbdff",
+              error: "#ffb4ab",
+              "on-secondary": "#00382f",
+              outline: "#8e9099",
+              "on-primary": "#143057",
+              "surface-tint": "#aec7f6",
+              "primary-fixed-dim": "#aec7f6",
+              "secondary-fixed-dim": "#44ddc1",
+              "on-secondary-fixed": "#00201a",
+              "on-tertiary-fixed-variant": "#4f00d0",
+              "inverse-surface": "#dde3ec",
+              "on-background": "#dde3ec",
+              "surface-container-highest": "#2f353c",
+              "on-secondary-fixed-variant": "#005145",
+              background: "#0e141a",
+              surface: "#0e141a",
+              primary: "#aec7f6",
+              "on-error-container": "#ffdad6",
+              "surface-variant": "#2f353c",
+              "primary-fixed": "#d6e3ff",
+              "outline-variant": "#44474e",
+              "inverse-on-surface": "#2b3138",
+              "surface-bright": "#343a41",
+              "on-secondary-container": "#00463b",
+              "on-tertiary-fixed": "#20005f",
+              "on-surface": "#dde3ec",
+              "on-primary-fixed": "#001b3d",
+              "on-surface-variant": "#c4c6cf",
+              "on-primary-fixed-variant": "#2d476f",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            fontFamily: {
+              headline: ["Manrope"],
+              body: ["Inter"],
+              label: ["Inter"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      .signature-gradient {
+        background: linear-gradient(135deg, #aec7f6 0%, #44ddc1 100%);
+      }
+      .glass-panel {
+        background-color: rgba(14, 20, 26, 0.7);
+        backdrop-filter: blur(24px);
+      }
+      .ambient-shadow {
+        box-shadow: 0px 20px 40px rgba(221, 227, 236, 0.06);
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body
+    class="bg-surface font-body text-on-surface min-h-screen flex flex-col overflow-x-hidden"
+  >
+    <!-- Background Decorative Elements -->
+    <div class="fixed inset-0 overflow-hidden pointer-events-none">
+      <div
+        class="absolute -top-[10%] -left-[5%] w-[60%] h-[60%] rounded-full opacity-10 blur-[120px] signature-gradient"
+      ></div>
+      <div
+        class="absolute -bottom-[10%] -right-[5%] w-[40%] h-[40%] rounded-full opacity-5 blur-[100px] bg-tertiary"
+      ></div>
+    </div>
+    <!-- Main Entry Canvas -->
+    <main
+      class="flex-grow flex flex-col items-center justify-center px-6 py-12 relative z-10 w-full max-w-md mx-auto"
+    >
+      <!-- Header Branding -->
+      <header class="text-center mb-12">
+        <h1
+          class="font-headline font-black text-4xl tracking-tighter text-white mb-2"
+        >
+          BankAlone
+        </h1>
+        <p
+          class="text-on-surface-variant text-sm tracking-wide font-medium uppercase opacity-80"
+        >
+          The Sovereign Ledger
+        </p>
+      </header>
+      <!-- Login Form Section -->
+      <section class="w-full space-y-8">
+        <div
+          class="bg-surface-container-low rounded-xl p-8 ambient-shadow relative"
+        >
+          <div class="mb-8">
+            <h2
+              class="font-headline font-bold text-2xl text-primary leading-tight"
+            >
+              Welcome Back
+            </h2>
+            <p class="text-on-surface-variant mt-2">
+              Enter your mobile to access your vault
+            </p>
+          </div>
+          <form class="space-y-6">
+            <!-- Mobile Number Input -->
+            <div class="space-y-2">
+              <label
+                class="text-[10px] font-bold uppercase tracking-[0.15em] text-on-tertiary-container ml-1"
+                >Mobile Number</label
+              >
+              <div
+                class="relative flex items-center bg-surface-container-high rounded-xl overflow-hidden group"
+              >
+                <span
+                  class="pl-4 pr-2 font-headline font-bold text-primary border-r border-outline-variant/15"
+                  >+92</span
+                >
+                <input
+                  class="w-full bg-transparent border-none focus:ring-0 text-white font-headline text-lg py-4 px-4 placeholder:text-on-surface-variant/40"
+                  placeholder="300 0000000"
+                  type="tel"
+                />
+                <div
+                  class="absolute bottom-0 left-0 w-full h-[2px] bg-tertiary scale-x-0 group-focus-within:scale-x-100 transition-transform duration-300 origin-left"
+                ></div>
+              </div>
+            </div>
+            <!-- OTP Placeholder (Visual State) -->
+            <div class="space-y-2 opacity-40">
+              <label
+                class="text-[10px] font-bold uppercase tracking-[0.15em] text-on-surface-variant ml-1"
+                >OTP Code</label
+              >
+              <div class="flex gap-3 justify-between">
+                <div
+                  class="w-full h-14 bg-surface-container-high rounded-xl border-b-2 border-transparent"
+                ></div>
+                <div
+                  class="w-full h-14 bg-surface-container-high rounded-xl border-b-2 border-transparent"
+                ></div>
+                <div
+                  class="w-full h-14 bg-surface-container-high rounded-xl border-b-2 border-transparent"
+                ></div>
+                <div
+                  class="w-full h-14 bg-surface-container-high rounded-xl border-b-2 border-transparent"
+                ></div>
+              </div>
+              <p class="text-[10px] text-right mt-1 text-on-surface-variant">
+                Will be sent via SMS
+              </p>
+            </div>
+            <!-- Actions -->
+            <div class="pt-4 flex flex-col gap-4">
+              <button
+                class="signature-gradient h-14 rounded-xl font-headline font-extrabold text-on-primary text-lg active:scale-95 transition-transform duration-200"
+                type="submit"
+              >
+                Login
+              </button>
+              <div class="flex items-center justify-between gap-4">
+                <button
+                  class="flex-grow bg-surface-container-highest rounded-xl py-4 font-label font-semibold text-sm text-on-surface hover:bg-surface-bright transition-colors active:scale-95"
+                  type="button"
+                >
+                  Continue as Guest
+                </button>
+                <button
+                  class="w-14 h-14 flex items-center justify-center bg-surface-container-highest rounded-xl text-secondary border border-secondary/15 active:scale-90 transition-all"
+                  type="button"
+                >
+                  <span
+                    class="material-symbols-outlined text-2xl"
+                    data-icon="fingerprint"
+                    >fingerprint</span
+                  >
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+        <!-- Signup Prompt -->
+        <div class="text-center">
+          <p class="text-on-surface-variant text-sm">
+            New to the ledger?
+            <button
+              class="text-secondary font-bold hover:underline underline-offset-4 ml-1"
+            >
+              Create Account
+            </button>
+          </p>
+        </div>
+      </section>
+      <!-- Security Badges Section -->
+      <footer class="mt-auto pt-16 w-full">
+        <div class="flex flex-col items-center gap-6">
+          <div
+            class="flex items-center gap-8 opacity-60 grayscale hover:grayscale-0 transition-all duration-500"
+          >
+            <div class="flex flex-col items-center">
+              <span
+                class="material-symbols-outlined text-on-surface-variant mb-1"
+                data-icon="verified_user"
+                >verified_user</span
+              >
+              <span class="text-[9px] font-bold tracking-widest uppercase"
+                >SBP Regulated</span
+              >
+            </div>
+            <div class="flex flex-col items-center">
+              <span
+                class="material-symbols-outlined text-on-surface-variant mb-1"
+                data-icon="encrypted"
+                >encrypted</span
+              >
+              <span class="text-[9px] font-bold tracking-widest uppercase"
+                >256-bit AES</span
+              >
+            </div>
+            <div class="flex flex-col items-center">
+              <span
+                class="material-symbols-outlined text-on-surface-variant mb-1"
+                data-icon="security"
+                >security</span
+              >
+              <span class="text-[9px] font-bold tracking-widest uppercase"
+                >PCI-DSS Level 1</span
+              >
+            </div>
+          </div>
+          <div
+            class="flex items-center gap-2 bg-secondary-container/10 px-4 py-2 rounded-full border border-secondary/5"
+          >
+            <span
+              class="w-2 h-2 rounded-full bg-secondary animate-pulse"
+            ></span>
+            <p
+              class="text-[10px] font-bold text-secondary uppercase tracking-tighter"
+            >
+              Servers Secure &amp; Operational
+            </p>
+          </div>
+        </div>
+      </footer>
+    </main>
+    <!-- Decorative Corner Visual -->
+    <div
+      class="fixed bottom-0 right-0 p-8 hidden lg:block opacity-20 pointer-events-none"
+    >
+      <div
+        class="relative w-64 h-64 border-r-2 border-b-2 border-secondary/20 rounded-br-[4rem]"
+      >
+        <div
+          class="absolute -top-10 -left-10 text-[120px] font-headline font-black text-secondary leading-none opacity-10"
+        >
+          B
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
